@@ -1,0 +1,692 @@
+{
+  "category": {
+    "slug": "bom-dan-dung",
+    "name_vi": "Bơm dân dụng",
+    "name_en": "Domestic pump",
+    "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html"
+  },
+  "products": [
+    {
+      "id": "qb-peripheral-pump",
+      "slug": "bom-canh-quat-qb",
+      "code": "QB",
+      "name_vi": "Bơm cánh quạt QB",
+      "name_en": "QB Peripheral pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm cánh quạt (Peripheral pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm cánh quạt dùng cho nước sạch sinh hoạt, hộ gia đình, công trình nhỏ và tưới tiêu nhẹ.",
+      "features_vi": [
+        "Cánh bơm dạng cánh quạt (peripheral impeller) cho cột áp tốt ở lưu lượng vừa và nhỏ",
+        "Phù hợp cấp nước sạch không chứa tạp chất mài mòn"
+      ],
+      "applications_vi": [
+        "Cấp nước sinh hoạt gia đình",
+        "Tưới vườn, tưới tiêu quy mô nhỏ",
+        "Cấp nước công trình nhỏ và nước ngầm nông"
+      ],
+      "media": {
+        "thumbnail": "/images/products/qb-peripheral-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": null,
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": null,
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fc-centrifugal-pump",
+      "slug": "bom-ly-tam-canh-don-fc",
+      "code": "FC",
+      "name_vi": "Bơm ly tâm cánh đơn FC",
+      "name_en": "FC Single-impeller centrifugal pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm ly tâm cánh đơn (Single-impeller centrifugal pump)",
+      "source_url": "https://fancypump.com/en-us/domestic_pump_5/fc_centrifugal_pump.html",
+      "short_desc_vi": "Bơm ly tâm cánh đơn vận hành ổn định cho nước sạch, sinh hoạt và tưới tiêu.",
+      "features_vi": [
+        "Thiết kế 1 cánh ly tâm phù hợp lưu lượng ổn định",
+        "Dùng cho nước sạch không hạt mài mòn và không ăn mòn"
+      ],
+      "applications_vi": [
+        "Cấp nước sinh hoạt và gia đình",
+        "Tưới tiêu nông nghiệp nhỏ",
+        "Chuyển nước sạch"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fc-centrifugal-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": null,
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": null,
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fjw1-self-priming-jet-pump",
+      "slug": "bom-tu-moi-fjw1",
+      "code": "FJW1",
+      "name_vi": "Bơm tự mồi FJW1",
+      "name_en": "FJW1 Self-priming jet pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm tự mồi (Self-priming jet pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm tự mồi thiết kế mới công suất đến 1.5HP cho cấp nước gia đình và hút nước sạch.",
+      "features_vi": [
+        "Khả năng tự mồi, công suất tối đa 1.5HP",
+        "Thiết kế gọn cho ứng dụng dân dụng"
+      ],
+      "applications_vi": [
+        "Cấp nước sinh hoạt gia đình",
+        "Hút nước từ bể chứa hoặc giếng nông"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fjw1-self-priming-jet-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": "up to 1.5HP",
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": null,
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fjw2-self-priming-jet-pump",
+      "slug": "bom-ly-tam-tu-moi-fjw2",
+      "code": "FJW2",
+      "name_vi": "Bơm ly tâm tự mồi FJW2",
+      "name_en": "FJW2 Self-priming jet pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm tự mồi (Self-priming jet pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm ly tâm tự mồi công suất đến 1.5HP phục vụ cấp nước và tưới tiêu dân dụng.",
+      "features_vi": [
+        "Dạng ly tâm tự mồi, công suất tối đa 1.5HP",
+        "Dễ mồi nước và vận hành ổn định"
+      ],
+      "applications_vi": [
+        "Cấp nước gia đình",
+        "Tưới tiêu và cấp nước sạch"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fjw2-self-priming-jet-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": "up to 1.5HP",
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": null,
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fjw3-self-priming-jet-pump",
+      "slug": "bom-ly-tam-tu-moi-fjw3",
+      "code": "FJW3",
+      "name_vi": "Bơm ly tâm tự mồi FJW3",
+      "name_en": "FJW3 Self-priming jet pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm tự mồi (Self-priming jet pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm ly tâm tự mồi công suất đến 2HP cho nhu cầu cấp nước dân dụng và công trình nhỏ.",
+      "features_vi": [
+        "Dải công suất lên tới 2HP",
+        "Tự mồi linh hoạt cho nước sạch"
+      ],
+      "applications_vi": [
+        "Cấp nước gia đình lớn",
+        "Tưới tiêu và cấp nước công trình nhỏ"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fjw3-self-priming-jet-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": "up to 2HP",
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": null,
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fja-self-priming-jet-pump",
+      "slug": "bom-tu-moi-fja",
+      "code": "FJA",
+      "name_vi": "Bơm tự mồi FJA",
+      "name_en": "FJA Self-priming jet pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm tự mồi (Self-priming jet pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm tự mồi công suất đến 1.5HP dùng cho cấp nước sạch sinh hoạt.",
+      "features_vi": [
+        "Công suất tối đa 1.5HP",
+        "Thiết kế tự mồi cho ứng dụng dân dụng"
+      ],
+      "applications_vi": [
+        "Cấp nước sinh hoạt",
+        "Tưới vườn và cấp nước hộ gia đình"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fja-self-priming-jet-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": "up to 1.5HP",
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": null,
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fjc-self-priming-jet-pump",
+      "slug": "bom-ly-tam-tu-moi-inox-fjc",
+      "code": "FJC",
+      "name_vi": "Bơm ly tâm tự mồi inox FJC",
+      "name_en": "FJC Self-priming stainless-steel centrifugal pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm tự mồi (Self-priming jet pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm ly tâm tự mồi thân/kết cấu inox chống ăn mòn tốt hơn cho cấp nước sạch.",
+      "features_vi": [
+        "Kết cấu thép không gỉ (stainless steel) tăng khả năng chống ăn mòn",
+        "Tự mồi tiện lợi cho nước sạch sinh hoạt"
+      ],
+      "applications_vi": [
+        "Cấp nước sạch gia đình",
+        "Hệ thống nước yêu cầu chống gỉ sét tốt hơn"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fjc-self-priming-jet-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": null,
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": "Stainless steel",
+        "body_material": "Stainless steel"
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fh-centrifugal-pump",
+      "slug": "bom-ly-tam-canh-don-fh",
+      "code": "FH",
+      "name_vi": "Bơm ly tâm cánh đơn FH",
+      "name_en": "FH Single-impeller centrifugal pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm ly tâm cánh đơn (Single-impeller centrifugal pump)",
+      "source_url": "https://fancypump.com/en-us/domestic_pump_5/fh_centrifugal_pump.html",
+      "short_desc_vi": "Bơm ly tâm cánh đơn thân gang bền bỉ, chịu tải tốt cho cấp nước và tưới tiêu.",
+      "features_vi": [
+        "Thân bơm bằng gang (cast iron) chắc chắn, độ bền cao",
+        "Thiết kế cánh đơn vận hành ổn định"
+      ],
+      "applications_vi": [
+        "Cấp nước dân dụng và công trình nhỏ",
+        "Tưới tiêu và chuyển nước sạch"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fh-centrifugal-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": null,
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": null,
+        "body_material": "Cast iron"
+      },
+      "performance_table": []
+    },
+    {
+      "id": "f2c-centrifugal-pump",
+      "slug": "bom-ly-tam-hai-tang-canh-f2c",
+      "code": "F2C",
+      "name_vi": "Bơm ly tâm hai tầng cánh F2C",
+      "name_en": "F2C Twin-impeller centrifugal pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm ly tâm hai tầng cánh (Twin-impeller centrifugal pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm ly tâm hai tầng cánh tạo cột áp cao hơn so với bơm cánh đơn cùng phân khúc.",
+      "features_vi": [
+        "Cấu tạo 2 cánh (twin-impeller) tăng cột áp hiệu quả",
+        "Phù hợp đẩy cao hoặc cấp nước xa"
+      ],
+      "applications_vi": [
+        "Cấp nước lên bồn cao, nhà nhiều tầng",
+        "Tưới tiêu cần cột áp cao hơn"
+      ],
+      "media": {
+        "thumbnail": "/images/products/f2c-centrifugal-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": null,
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": null,
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "wzb-peripheral-pump",
+      "slug": "bom-canh-quat-tu-moi-wzb",
+      "code": "WZB",
+      "name_vi": "Bơm cánh quạt tự mồi WZB",
+      "name_en": "WZB Self-priming peripheral pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm cánh quạt (Peripheral pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm cánh quạt tự mồi gọn nhẹ cho cấp nước sạch và tăng áp/đẩy cao dân dụng.",
+      "features_vi": [
+        "Kết hợp ưu điểm tự mồi và cánh quạt",
+        "Gọn gàng, dễ lắp đặt cho gia đình"
+      ],
+      "applications_vi": [
+        "Cấp nước sinh hoạt gia đình",
+        "Hút nước sạch và tưới tiêu nhỏ"
+      ],
+      "media": {
+        "thumbnail": "/images/products/wzb-peripheral-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": null,
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": null,
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fmb-centrifugal-pump",
+      "slug": "bom-ly-tam-hai-tang-canh-fmb",
+      "code": "FMB",
+      "name_vi": "Bơm ly tâm hai tầng cánh FMB",
+      "name_en": "FMB Twin-impeller centrifugal pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm ly tâm hai tầng cánh (Twin-impeller centrifugal pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5/352.html",
+      "short_desc_vi": "Bơm ly tâm hai tầng cánh dùng cho cấp nước sạch và ứng dụng cần cột áp ổn định.",
+      "features_vi": [
+        "Thiết kế hai tầng cánh (twin-impeller)",
+        "Phù hợp cấp nước dân dụng và công trình nhỏ"
+      ],
+      "applications_vi": [
+        "Cấp nước sinh hoạt và bồn chứa trên cao",
+        "Tưới tiêu và cấp nước sạch"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fmb-centrifugal-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": null,
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": null,
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fab-centrifugal-pump",
+      "slug": "bom-ly-tam-hai-tang-canh-tu-moi-fab",
+      "code": "FAB",
+      "name_vi": "Bơm ly tâm hai tầng cánh tự mồi FAB",
+      "name_en": "FAB Self priming twin-impeller centrifugal pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm ly tâm hai tầng cánh (Twin-impeller centrifugal pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm ly tâm hai tầng cánh có khả năng tự mồi, đáp ứng cột áp và khả năng hút mồi linh hoạt.",
+      "features_vi": [
+        "Tự mồi kết hợp cấu tạo hai tầng cánh",
+        "Phù hợp nguồn nước cần hút mồi và đẩy cao"
+      ],
+      "applications_vi": [
+        "Cấp nước gia đình và bồn trên cao",
+        "Tưới tiêu và hút nước sạch"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fab-centrifugal-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": null,
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": null,
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fhs-centrifugal-pump",
+      "slug": "bom-ly-tam-tu-moi-fhs",
+      "code": "FHS",
+      "name_vi": "Bơm ly tâm tự mồi FHS",
+      "name_en": "FHS Self-priming centrifugal pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm tự mồi (Self-priming centrifugal pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm ly tâm tự mồi dòng FHS cho cấp nước sạch, sinh hoạt và tưới tiêu.",
+      "features_vi": [
+        "Cơ chế tự mồi thuận tiện khi khởi động",
+        "Vận hành ổn định cho nước sạch"
+      ],
+      "applications_vi": [
+        "Cấp nước sinh hoạt gia đình",
+        "Tưới tiêu và chuyển nước sạch"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fhs-centrifugal-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": null,
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": null,
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fpw-booster-pump",
+      "slug": "bom-tang-ap-tu-dong-canh-quat-fpw",
+      "code": "FPW",
+      "name_vi": "Bơm tăng áp tự động cánh quạt FPW",
+      "name_en": "FPW Automatic booster pump with peripheral impeller",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm tăng áp tự động (Automatic booster pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm tăng áp tự động sử dụng cánh quạt giúp ổn định áp lực nước trong gia đình.",
+      "features_vi": [
+        "Tự động bật/tắt theo nhu cầu sử dụng nước",
+        "Cánh quạt phù hợp duy trì áp lực ổn định"
+      ],
+      "applications_vi": [
+        "Tăng áp vòi sen, chậu rửa, máy giặt, bình nóng lạnh",
+        "Ổn định áp lực nước sinh hoạt hộ gia đình"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fpw-booster-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": null,
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": "Peripheral impeller",
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fpa-booster-pump",
+      "slug": "bom-tang-ap-tu-dong-canh-quat-fpa",
+      "code": "FPA",
+      "name_vi": "Bơm tăng áp tự động cánh quạt FPA",
+      "name_en": "FPA Automatic booster pump with peripheral impeller",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm tăng áp tự động (Automatic booster pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm tăng áp tự động cánh quạt dòng FPA cho hệ thống cấp nước gia đình.",
+      "features_vi": [
+        "Vận hành tăng áp tự động cho đường ống gia đình",
+        "Thiết kế cánh quạt gọn nhẹ"
+      ],
+      "applications_vi": [
+        "Tăng áp đường ống cấp nước sinh hoạt",
+        "Cải thiện áp lực nước yếu trong nhà"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fpa-booster-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": null,
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": "Peripheral impeller",
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fps-booster-pump",
+      "slug": "bom-tang-ap-tu-dong-canh-quat-fps",
+      "code": "FPS",
+      "name_vi": "Bơm tăng áp tự động cánh quạt FPS",
+      "name_en": "FPS Automatic booster pump with peripheral impeller",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm tăng áp tự động (Automatic booster pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm tăng áp tự động cánh quạt dòng FPS giữ áp lực nước đều cho sinh hoạt.",
+      "features_vi": [
+        "Tự động điều khiển theo dòng chảy/áp lực",
+        "Cánh quạt đáp ứng tốt nhu cầu tăng áp dân dụng"
+      ],
+      "applications_vi": [
+        "Tăng áp cấp nước gia đình",
+        "Ổn định áp lực cho các thiết bị dùng nước"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fps-booster-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": null,
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": null,
+        "impeller_material": "Peripheral impeller",
+        "body_material": null
+      },
+      "performance_table": []
+    },
+    {
+      "id": "fp-permanent-magnet-pump",
+      "slug": "bom-bien-tan-nam-cham-vinh-cuu-fp",
+      "code": "FP",
+      "name_vi": "Bơm biến tần nam châm vĩnh cửu FP",
+      "name_en": "FP Intelligent permanent magnet variable frequency pump",
+      "category_slug": "bom-dan-dung",
+      "sub_category": "Bơm biến tần thông minh (Variable frequency pump)",
+      "source_url": "https://www.fancypump.com/en-us/domestic_pump_5.html",
+      "short_desc_vi": "Bơm thông minh biến tần nam châm vĩnh cửu, tự điều chỉnh tốc độ theo nhu cầu áp lực và tiết kiệm điện.",
+      "features_vi": [
+        "Động cơ nam châm vĩnh cửu kết hợp điều khiển biến tần thông minh",
+        "Giữ áp lực ổn định, êm hơn và tiết kiệm điện năng"
+      ],
+      "applications_vi": [
+        "Tăng áp thông minh cho nhà phố, biệt thự, căn hộ",
+        "Hệ thống cấp nước cần giữ áp lực đều và tiết kiệm điện"
+      ],
+      "media": {
+        "thumbnail": "/images/products/fp-permanent-magnet-pump.jpg",
+        "gallery": [],
+        "curve_image": null,
+        "datasheet_pdf": null
+      },
+      "specs": {
+        "power_kw": null,
+        "power_hp": null,
+        "voltage": null,
+        "frequency_hz": [
+          50,
+          60
+        ],
+        "inlet_outlet": null,
+        "liquid_temp_c": null,
+        "motor_class": "Permanent magnet VFD",
+        "impeller_material": null,
+        "body_material": null
+      },
+      "performance_table": []
+    }
+  ]
+}
