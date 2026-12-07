@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>FANCY PUMP - Nhà sản xuất & cung cấp máy bơm nước chất lượng cao chuyên biệt</title>
-  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=PT9A7JYT05blmuqqj8JTXH6xq9UPXCOpLu2ssTl00WzJgujGbePIvgN4SjA_qW0W7qChYKFZnpY2xB8LnLtflcRgRybzUxp0G4MF9S4dsVa1TozkucYCkxSFRN87JZQgkZPi2WVdOYZgfk2tAwLxpOrz9H3CiT_SmBYtA5ntwnoWWmRtdyoB8U6i_eShIy6DgqZ14hx1J-Cy6iOPAXGlS1Pqw_8JEpcO4IwDAwo2OswaNwb93EqWjNIw1seqebiISfC3x2snIXa4G1jH0rp0ks_uXLj40Yw_K4KYLS0-EB9MhnwDR1MRDIQkYXHmWDA8" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pCbE1qQmpPVGc1WWpkbE5XVmpNR1U1TURBd05qWXhZalkzTldObFpUTTNNVEE0WldJMlpETXpNbUV4WW1JeFpqUVNDeElIRUtmQW05S3pFeGdCJmZpbGVuYW1lPWluZGV4Lmh0bWwmb3BpPTEwMzEzNTA1MA"/><style>
+  <style>
     :root {
       --blue-dark: #005596;
       --blue-main: #0072bc;
@@ -189,6 +189,7 @@
       border: 1px solid #cce6f6;
       border-radius: 4px;
       transition: all 0.18s ease;
+      cursor: pointer;
     }
 
     .model-chip:hover {
@@ -470,6 +471,139 @@
       height: auto;
       display: block;
       margin: 0 auto;
+    }
+
+    /* ==================== JSON CATALOG GRID (DOMESTIC PUMP) ==================== */
+    .json-catalog-box {
+      max-width: 1160px;
+      margin: 34px auto 8px;
+      text-align: left;
+      background: #ffffff;
+      border: 1px solid #dce6f0;
+      border-radius: 6px;
+      padding: 20px;
+    }
+
+    .json-catalog-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid #e7edf3;
+    }
+
+    .json-catalog-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--blue-dark);
+    }
+
+    .json-catalog-meta {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .json-products-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .json-product-card {
+      border: 1px solid #e3eaf1;
+      border-radius: 5px;
+      padding: 14px 16px;
+      background: #f9fbfd;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .json-product-card:hover {
+      border-color: var(--blue-main);
+      box-shadow: 0 6px 16px rgba(0, 114, 188, 0.08);
+    }
+
+    .json-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .json-code-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #ffffff;
+      background: var(--blue-main);
+      border-radius: 3px;
+    }
+
+    .json-subcat {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      text-align: right;
+    }
+
+    .json-card-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.35;
+    }
+
+    .json-card-desc {
+      font-size: 13px;
+      color: var(--text-body);
+      line-height: 1.45;
+    }
+
+    .json-card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed #dde5ee;
+      font-size: 12.5px;
+    }
+
+    .json-btn-detail {
+      background: none;
+      border: none;
+      color: var(--blue-main);
+      font-weight: 600;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .json-btn-detail:hover {
+      color: var(--blue-dark);
+      text-decoration: underline;
+    }
+
+    .json-btn-quote {
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+      border: 1px solid #c6e2f5;
+      border-radius: 3px;
+      padding: 4px 9px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .json-btn-quote:hover {
+      background: var(--blue-main);
+      color: #ffffff;
+      border-color: var(--blue-main);
     }
 
     /* ==================== LEAVE YOUR MESSAGE FORM ==================== */
@@ -789,7 +923,7 @@
     .modal-card {
       background: #ffffff;
       width: 100%;
-      max-width: 660px;
+      max-width: 680px;
       border-radius: 6px;
       overflow: hidden;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
@@ -828,6 +962,37 @@
       margin-bottom: 14px;
       color: var(--text-body);
       font-size: 14px;
+    }
+
+    .modal-list {
+      margin: 0 0 14px 18px;
+      font-size: 13.5px;
+      color: var(--text-body);
+    }
+
+    .modal-list li {
+      margin-bottom: 4px;
+    }
+
+    .modal-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      margin-bottom: 14px;
+      font-size: 13px;
+    }
+
+    .modal-table th,
+    .modal-table td {
+      border: 1px solid var(--border-light);
+      padding: 7px 10px;
+      text-align: left;
+    }
+
+    .modal-table th {
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+      font-weight: 700;
     }
 
     .modal-models-label {
@@ -920,13 +1085,18 @@
         grid-template-columns: repeat(2, 1fr);
       }
 
+      .json-products-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
       .footer-inner {
         grid-template-columns: 1fr 1fr;
       }
     }
 
     @media (max-width: 640px) {
-      .category-tiles-grid {
+      .category-tiles-grid,
+      .json-products-grid {
         grid-template-columns: 1fr;
       }
 
@@ -1570,7 +1740,7 @@
       </div>
     </section>
 
-    <!-- 4. Bơm dân dụng -->
+    <!-- 4. Bơm dân dụng (Tích hợp dữ liệu từ ./domestic-pump.json) -->
     <section id="sec-domestic" class="showcase-item">
       <h2 class="showcase-heading">Bơm dân dụng</h2>
       <p class="showcase-subtitle">Mỗi ngôi nhà đều nên có một chiếc</p>
@@ -1593,6 +1763,14 @@
             <rect x="268" y="116" width="28" height="32" rx="3" fill="#2c3136"/>
           </g>
         </svg>
+      </div>
+
+      <div id="domesticJsonBox" class="json-catalog-box">
+        <div class="json-catalog-head">
+          <div id="domesticJsonTitle" class="json-catalog-title">Danh sách dòng Bơm dân dụng (từ domestic-pump.json)</div>
+          <div id="domesticJsonMeta" class="json-catalog-meta">Đang tải dữ liệu...</div>
+        </div>
+        <div id="domesticJsonGrid" class="json-products-grid"></div>
       </div>
     </section>
 
@@ -1804,8 +1982,9 @@
         <h3 id="modalTitle">Chi tiết dòng bơm</h3>
         <button type="button" class="modal-close" onclick="closeDetailModal()" aria-label="Đóng">&times;</button>
       </div>
-      <div class="modal-body">
+      <div class="modal-body" id="modalBody">
         <p id="modalDesc"></p>
+        <div id="modalExtra"></div>
         <div class="modal-models-label">Danh sách mã dòng sản phẩm:</div>
         <div id="modalChips" class="model-chips"></div>
       </div>
@@ -1852,11 +2031,125 @@
       }
     };
 
+    let domesticProductsCache = [];
+
+    function renderDomesticCards(jsonData, sourceLabel) {
+      const products = Array.isArray(jsonData.products) ? jsonData.products : [];
+      domesticProductsCache = products;
+
+      const titleEl = document.getElementById("domesticJsonTitle");
+      const metaEl = document.getElementById("domesticJsonMeta");
+      const gridEl = document.getElementById("domesticJsonGrid");
+
+      const catName = (jsonData.category && jsonData.category.name_vi) || "Bơm dân dụng";
+      titleEl.textContent = `Danh sách ${catName} (${products.length} dòng máy)`;
+      metaEl.textContent = `Nguồn: ${sourceLabel}`;
+
+      gridEl.innerHTML = products.map((p, idx) => `
+        <div class="json-product-card">
+          <div>
+            <div class="json-card-top">
+              <span class="json-code-badge">${p.code || ""}</span>
+              <span class="json-subcat">${p.sub_category || ""}</span>
+            </div>
+            <div class="json-card-title" style="margin-top:8px;">${p.name_vi || p.name_en}</div>
+          </div>
+          <div class="json-card-desc">${p.short_desc_vi || ""}</div>
+          <div class="json-card-actions">
+            <button type="button" class="json-btn-detail" onclick="openDomesticProductModal(${idx})">Thông số &amp; Q-H</button>
+            <button type="button" class="json-btn-quote" onclick="prefillInquiry('${p.name_vi} (${p.code})')">Báo giá</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    async function initDomesticCatalog() {
+      try {
+        const res = await fetch("./domestic-pump.json", { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        renderDomesticCards(data, "domestic-pump.json");
+      } catch (err) {
+        const fallbackData = {
+          category: { name_vi: "Bơm dân dụng" },
+          products: CATEGORY_DATA["Bơm dân dụng"].models.map((code, i) => ({
+            id: code.toLowerCase(),
+            code,
+            name_vi: `Bơm dân dụng ${code}`,
+            name_en: `${code} Domestic pump`,
+            sub_category: "Dòng bơm dân dụng Fancy Pump",
+            short_desc_vi: "Dùng cho cấp nước sinh hoạt, tăng áp hoặc hút/đẩy nước sạch hộ gia đình.",
+            features_vi: ["Vận hành ổn định cho nước sạch sinh hoạt", "Dễ lắp đặt và bảo trì"],
+            applications_vi: ["Cấp nước gia đình", "Tưới tiêu và cấp nước sinh hoạt"],
+            specs: { power_hp: i === 2 || i === 3 || i === 5 ? "up to 1.5HP" : (i === 4 ? "up to 2HP" : "Đang cập nhật catalog"), frequency_hz: [50, 60] },
+            performance_table: []
+          }))
+        };
+        renderDomesticCards(fallbackData, "dữ liệu dự phòng (mở qua http/Cloudflare để đọc trực tiếp JSON)");
+      }
+    }
+
+    function openDomesticProductModal(index) {
+      const p = domesticProductsCache[index];
+      if (!p) return;
+
+      document.getElementById("modalTitle").textContent = `${p.name_vi} — Mã ${p.code}`;
+      document.getElementById("modalDesc").textContent = p.short_desc_vi || "";
+
+      const featuresHtml = Array.isArray(p.features_vi) && p.features_vi.length
+        ? `<div class="modal-models-label">Đặc điểm nổi bật:</div><ul class="modal-list">${p.features_vi.map(f => `<li>${f}</li>`).join("")}</ul>`
+        : "";
+
+      const appsHtml = Array.isArray(p.applications_vi) && p.applications_vi.length
+        ? `<div class="modal-models-label">Ứng dụng chính:</div><ul class="modal-list">${p.applications_vi.map(a => `<li>${a}</li>`).join("")}</ul>`
+        : "";
+
+      const specs = p.specs || {};
+      const freqText = Array.isArray(specs.frequency_hz) ? `${specs.frequency_hz.join(" / ")} Hz` : (specs.frequency_hz || "50 / 60 Hz");
+
+      const perfRows = Array.isArray(p.performance_table) && p.performance_table.length
+        ? p.performance_table.map(row => `
+            <tr>
+              <td>${row.variant || "-"}</td>
+              <td>${row.flow_m3h ?? "-"}</td>
+              <td>${row.head_m ?? "-"}</td>
+              <td>${row.power_kw ?? "-"}</td>
+            </tr>
+          `).join("")
+        : `<tr><td colspan="4" style="color:#6c727a;">Đang cập nhật bảng lưu lượng (Q - m³/h) và cột áp (H - m) theo từng model chi tiết.</td></tr>`;
+
+      document.getElementById("modalExtra").innerHTML = `
+        ${featuresHtml}
+        ${appsHtml}
+        <div class="modal-models-label">Thông số kỹ thuật:</div>
+        <table class="modal-table">
+          <tr><th>Công suất (HP)</th><td>${specs.power_hp || "Theo catalog"}</td><th>Tần số</th><td>${freqText}</td></tr>
+          <tr><th>Vật liệu cánh</th><td>${specs.impeller_material || "Theo catalog"}</td><th>Vật liệu thân</th><td>${specs.body_material || "Theo catalog"}</td></tr>
+        </table>
+        <div class="modal-models-label">Bảng lưu lượng (Q) &amp; cột áp (H):</div>
+        <table class="modal-table">
+          <thead>
+            <tr><th>Model</th><th>Lưu lượng Q (m³/h)</th><th>Cột áp H (m)</th><th>Công suất (kW)</th></tr>
+          </thead>
+          <tbody>${perfRows}</tbody>
+        </table>
+      `;
+
+      document.getElementById("modalChips").innerHTML = `<span class="model-chip">${p.code}</span>`;
+      document.getElementById("modalInquiryBtn").onclick = () => {
+        closeDetailModal();
+        prefillInquiry(`${p.name_vi} (${p.code})`);
+      };
+
+      document.getElementById("detailModal").classList.add("open");
+    }
+
     function openDetailModal(categoryName) {
       const info = CATEGORY_DATA[categoryName];
       if (!info) return;
       document.getElementById("modalTitle").textContent = categoryName;
       document.getElementById("modalDesc").textContent = info.summary;
+      document.getElementById("modalExtra").innerHTML = "";
 
       const chipsWrap = document.getElementById("modalChips");
       chipsWrap.innerHTML = "";
@@ -1935,6 +2228,8 @@
       feedback.textContent = "Cảm ơn " + name + "! Yêu cầu của bạn đã được ghi nhận, chúng tôi sẽ liên hệ trong vòng 24 giờ.";
       this.reset();
     });
+
+    initDomesticCatalog();
   </script>
 </body>
 </html>
