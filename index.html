@@ -244,4 +244,2022 @@
       display: block;
     }
 
-    .lang-menu
+    .lang-menu button {
+      width: 100%;
+      text-align: left;
+      padding: 8px 14px;
+      border: none;
+      background: #ffffff;
+      font-size: 13px;
+      color: var(--text-dark);
+      cursor: pointer;
+    }
+
+    .lang-menu button:hover,
+    .lang-menu button.active {
+      background: var(--blue-soft);
+      color: var(--blue-main);
+      font-weight: 600;
+    }
+
+    .mobile-toggle {
+      display: none;
+      width: 38px;
+      height: 38px;
+      border: 1px solid #dce3ea;
+      border-radius: 5px;
+      background: #fff;
+      color: var(--blue-dark);
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* ==================== HERO BANNER ==================== */
+    .hero-banner-section {
+      background-color: var(--bg-banner);
+      border-bottom: 1px solid #e7eaee;
+      padding: 16px 20px 8px;
+    }
+
+    .hero-banner-box {
+      max-width: 1280px;
+      margin: 0 auto;
+      position: relative;
+      border-radius: 4px;
+      overflow: hidden;
+      background: var(--bg-banner);
+    }
+
+    .hero-banner-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* ==================== INTRO + 8 CATEGORY GRID ==================== */
+    .overview-section {
+      max-width: 1280px;
+      margin: 0 auto;
+      background: #ffffff;
+    }
+
+    .overview-grid {
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .overview-left {
+      padding: 36px 28px;
+      background: #f8fafc;
+      border-right: 1px solid var(--border-light);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .overview-left h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 12px;
+      line-height: 1.25;
+    }
+
+    .overview-left p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+      line-height: 1.55;
+    }
+
+    .btn-all-products {
+      display: inline-block;
+      padding: 8px 20px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--blue-main);
+      background: #ffffff;
+      border: 1px solid #b8d8ee;
+      border-radius: 20px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-all-products:hover {
+      background: var(--blue-main);
+      color: #ffffff;
+      border-color: var(--blue-main);
+    }
+
+    .category-tiles-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+
+    .category-tile {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 24px 20px;
+      background: var(--bg-cat-card);
+      border-right: 1px solid #eceff2;
+      border-bottom: 1px solid #eceff2;
+      transition: all 0.2s ease;
+    }
+
+    .category-tile:nth-child(4n) {
+      border-right: none;
+    }
+
+    .category-tile:nth-last-child(-n+4) {
+      border-bottom: none;
+    }
+
+    .category-tile:hover {
+      background: var(--blue-soft);
+    }
+
+    .category-tile svg {
+      width: 46px;
+      height: 46px;
+      flex-shrink: 0;
+      stroke: var(--blue-dark);
+      fill: none;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .category-tile span {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--text-dark);
+      line-height: 1.3;
+    }
+
+    .category-tile:hover span {
+      color: var(--blue-main);
+    }
+
+    /* ==================== PRODUCT SHOWCASE SECTIONS ==================== */
+    .showcase-list {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .showcase-item {
+      padding: 58px 24px 44px;
+      text-align: center;
+      border-bottom: 1px solid #eef1f4;
+      background: #ffffff;
+    }
+
+    .showcase-item:nth-child(even) {
+      background: #fafbfd;
+    }
+
+    .showcase-heading {
+      font-size: 34px;
+      font-weight: 600;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+      letter-spacing: -0.3px;
+    }
+
+    .showcase-subtitle {
+      font-size: 21px;
+      font-weight: 400;
+      color: #4a5058;
+      margin-bottom: 6px;
+    }
+
+    .showcase-desc {
+      font-size: 14.5px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .showcase-links {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      margin-bottom: 26px;
+      flex-wrap: wrap;
+    }
+
+    .showcase-link {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--blue-main);
+      transition: color 0.2s ease;
+    }
+
+    .showcase-link:hover {
+      color: var(--blue-dark);
+      text-decoration: underline;
+    }
+
+    .showcase-visual {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .showcase-visual svg {
+      width: 100%;
+      max-height: 330px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* ==================== JSON CATALOG GRID (DOMESTIC PUMP) ==================== */
+    .json-catalog-box {
+      max-width: 1160px;
+      margin: 34px auto 8px;
+      text-align: left;
+      background: #ffffff;
+      border: 1px solid #dce6f0;
+      border-radius: 6px;
+      padding: 20px;
+    }
+
+    .json-catalog-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid #e7edf3;
+    }
+
+    .json-catalog-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--blue-dark);
+    }
+
+    .json-catalog-meta {
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .json-products-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .json-product-card {
+      border: 1px solid #e3eaf1;
+      border-radius: 5px;
+      padding: 14px 16px;
+      background: #f9fbfd;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .json-product-card:hover {
+      border-color: var(--blue-main);
+      box-shadow: 0 6px 16px rgba(0, 114, 188, 0.08);
+    }
+
+    .json-card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .json-code-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      font-size: 12px;
+      font-weight: 700;
+      color: #ffffff;
+      background: var(--blue-main);
+      border-radius: 3px;
+    }
+
+    .json-subcat {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      text-align: right;
+    }
+
+    .json-card-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text-dark);
+      line-height: 1.35;
+    }
+
+    .json-card-title a:hover {
+      color: var(--blue-main);
+    }
+
+    .json-card-desc {
+      font-size: 13px;
+      color: var(--text-body);
+      line-height: 1.45;
+    }
+
+    .json-card-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed #dde5ee;
+      font-size: 12.5px;
+      flex-wrap: wrap;
+    }
+
+    .json-action-group {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .json-btn-detail {
+      background: none;
+      border: none;
+      color: var(--blue-main);
+      font-weight: 600;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .json-btn-detail:hover {
+      color: var(--blue-dark);
+      text-decoration: underline;
+    }
+
+    .json-link-source {
+      color: var(--blue-dark);
+      font-weight: 600;
+    }
+
+    .json-link-source:hover {
+      text-decoration: underline;
+    }
+
+    .json-btn-quote {
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+      border: 1px solid #c6e2f5;
+      border-radius: 3px;
+      padding: 4px 9px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .json-btn-quote:hover {
+      background: var(--blue-main);
+      color: #ffffff;
+      border-color: var(--blue-main);
+    }
+
+    /* ==================== LEAVE YOUR MESSAGE FORM ==================== */
+    .message-section {
+      background: var(--bg-form);
+      padding: 56px 20px 64px;
+      border-top: 1px solid #e4e7ec;
+    }
+
+    .message-container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .message-title {
+      text-align: center;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      color: var(--blue-main);
+      margin-bottom: 32px;
+      text-transform: uppercase;
+    }
+
+    .message-form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px 18px;
+      margin-bottom: 14px;
+    }
+
+    .form-control {
+      width: 100%;
+      background: #ffffff;
+      border: 1px solid #d5dbe2;
+      border-radius: 3px;
+      padding: 11px 14px;
+      font-size: 13.5px;
+      color: var(--text-dark);
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .form-control::placeholder {
+      color: #9aa1a9;
+    }
+
+    .form-control:focus {
+      border-color: var(--blue-main);
+      box-shadow: 0 0 0 3px rgba(0, 114, 188, 0.12);
+    }
+
+    .form-textarea {
+      width: 100%;
+      min-height: 155px;
+      resize: vertical;
+      background: #ffffff;
+      border: 1px solid #d5dbe2;
+      border-radius: 3px;
+      padding: 12px 14px;
+      font-size: 13.5px;
+      color: var(--text-dark);
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .form-textarea::placeholder {
+      color: #9aa1a9;
+    }
+
+    .form-textarea:focus {
+      border-color: var(--blue-main);
+      box-shadow: 0 0 0 3px rgba(0, 114, 188, 0.12);
+    }
+
+    .form-submit-wrap {
+      text-align: center;
+      margin-top: 22px;
+    }
+
+    .btn-submit-msg {
+      display: inline-block;
+      min-width: 340px;
+      max-width: 100%;
+      padding: 11px 28px;
+      background: var(--blue-main);
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      border: none;
+      border-radius: 3px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .btn-submit-msg:hover {
+      background: var(--blue-dark);
+    }
+
+    .form-feedback {
+      margin-top: 14px;
+      text-align: center;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--blue-dark);
+      display: none;
+    }
+
+    /* ==================== BLUE ACCENT STRIPE ABOVE FOOTER ==================== */
+    .footer-stripe-divider {
+      height: 12px;
+      background: #e9ecef;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .footer-stripe-divider::after {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 0;
+      bottom: 0;
+      width: 52%;
+      background: repeating-linear-gradient(
+        to bottom,
+        var(--blue-main) 0px,
+        var(--blue-main) 2px,
+        transparent 2px,
+        transparent 4px
+      );
+      border-left: 3px solid var(--blue-main);
+    }
+
+    /* ==================== FOOTER ==================== */
+    .site-footer {
+      background: var(--bg-footer);
+      color: #cfd4da;
+      padding: 48px 24px 36px;
+      font-size: 13px;
+    }
+
+    .footer-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.25fr 1.5fr 0.9fr 1.55fr;
+      gap: 32px;
+      align-items: start;
+    }
+
+    .footer-brand-name {
+      font-size: 30px;
+      font-weight: 900;
+      color: var(--blue-light);
+      line-height: 1;
+      letter-spacing: 0.5px;
+    }
+
+    .footer-brand-slogan {
+      font-size: 12px;
+      color: #e2e6ea;
+      margin-top: 4px;
+      margin-bottom: 18px;
+    }
+
+    .footer-socials {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .social-badge {
+      width: 26px;
+      height: 26px;
+      border-radius: 4px;
+      background: #cfd4da;
+      color: var(--bg-footer);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 700;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .social-badge:hover {
+      background: var(--blue-light);
+      color: #ffffff;
+    }
+
+    .footer-col-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 14px;
+    }
+
+    .footer-product-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px 18px;
+    }
+
+    .footer-link-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-link-list a {
+      color: #c8ced4;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 0.2s ease;
+    }
+
+    .footer-link-list a::before {
+      content: "▸";
+      color: var(--blue-light);
+      font-size: 11px;
+    }
+
+    .footer-link-list a:hover {
+      color: #ffffff;
+    }
+
+    .footer-contact-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      color: #d0d5dc;
+    }
+
+    .footer-contact-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      line-height: 1.45;
+    }
+
+    .footer-contact-bullet {
+      color: var(--blue-light);
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    /* ==================== FLOATING SIDEBAR ==================== */
+    .floating-sidebar {
+      position: fixed;
+      right: 0;
+      top: 56%;
+      transform: translateY(-50%);
+      z-index: 850;
+      display: flex;
+      flex-direction: column;
+      background: var(--blue-main);
+      box-shadow: -3px 4px 16px rgba(0, 50, 90, 0.2);
+      border-radius: 4px 0 0 4px;
+      overflow: hidden;
+    }
+
+    .float-inquiry-tab {
+      background: var(--blue-dark);
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      padding: 9px 6px;
+      text-align: center;
+      border: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+      cursor: pointer;
+    }
+
+    .float-btn {
+      width: 44px;
+      height: 44px;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background 0.2s ease;
+    }
+
+    .float-btn:last-child {
+      border-bottom: none;
+    }
+
+    .float-btn:hover {
+      background: var(--blue-light);
+    }
+
+    /* ==================== DETAIL MODAL ==================== */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 28, 42, 0.55);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: #ffffff;
+      width: 100%;
+      max-width: 680px;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+      border-top: 4px solid var(--blue-main);
+    }
+
+    .modal-header {
+      padding: 16px 22px;
+      border-bottom: 1px solid var(--border-light);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .modal-header h3 {
+      font-size: 18px;
+      color: var(--blue-dark);
+    }
+
+    .modal-close {
+      background: none;
+      border: none;
+      font-size: 24px;
+      line-height: 1;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .modal-body {
+      padding: 20px 22px;
+      max-height: 75vh;
+      overflow-y: auto;
+    }
+
+    .modal-body p {
+      margin-bottom: 14px;
+      color: var(--text-body);
+      font-size: 14px;
+    }
+
+    .modal-list {
+      margin: 0 0 14px 18px;
+      font-size: 13.5px;
+      color: var(--text-body);
+    }
+
+    .modal-list li {
+      margin-bottom: 4px;
+    }
+
+    .modal-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      margin-bottom: 14px;
+      font-size: 13px;
+    }
+
+    .modal-table th,
+    .modal-table td {
+      border: 1px solid var(--border-light);
+      padding: 7px 10px;
+      text-align: left;
+    }
+
+    .modal-table th {
+      background: var(--blue-soft);
+      color: var(--blue-dark);
+      font-weight: 700;
+    }
+
+    .modal-models-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-dark);
+      margin-bottom: 10px;
+    }
+
+    .modal-footer {
+      padding: 14px 22px;
+      background: #f8fafc;
+      border-top: 1px solid var(--border-light);
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-modal-primary {
+      background: var(--blue-main);
+      color: #ffffff;
+      border: none;
+      padding: 8px 18px;
+      border-radius: 4px;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .btn-modal-secondary {
+      background: #ffffff;
+      color: var(--text-dark);
+      border: 1px solid #cfd6de;
+      padding: 8px 16px;
+      border-radius: 4px;
+      font-size: 13.5px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    /* ==================== RESPONSIVE ==================== */
+    @media (max-width: 1180px) {
+      .main-nav {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 12px 20px;
+        border-bottom: 1px solid var(--border-light);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+      }
+
+      .main-nav.mobile-open {
+        display: flex;
+      }
+
+      .nav-link {
+        padding: 10px 8px;
+      }
+
+      .mega-dropdown {
+        position: static;
+        box-shadow: none;
+        border: none;
+        padding: 8px 12px 14px;
+        background: #f8fafc;
+      }
+
+      .mobile-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+
+    @media (max-width: 960px) {
+      .overview-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .overview-left {
+        border-right: none;
+        border-bottom: 1px solid var(--border-light);
+      }
+
+      .category-tiles-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .json-products-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .category-tiles-grid,
+      .json-products-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .message-form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .showcase-heading {
+        font-size: 27px;
+      }
+
+      .showcase-subtitle {
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand-logo" aria-label="FANCY">
+        <div class="brand-logo-top">
+          <svg width="26" height="24" viewBox="0 0 28 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M3 3H25L21 9H8L6 12H18L15 17H4L3 3Z" fill="#0072bc"/>
+            <path d="M4 18H13L11 22H4V18Z" fill="#0095da"/>
+          </svg>
+          <span class="brand-logo-text">FANCY</span>
+        </div>
+        <span class="brand-logo-sub">the pump of arts</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+        <div class="nav-item">
+          <a href="#company" class="nav-link">Công ty</a>
+          <div class="mega-dropdown">
+            <div class="mega-dropdown-inner">
+              <div class="mega-title-bar">
+                <h4>Công ty - FANCY PUMP (ZHEJIANG) Co., Ltd</h4>
+                <span>Chuyên sản xuất & cung cấp máy bơm nước chất lượng cao</span>
+              </div>
+              <div class="model-chips">
+                <a href="#company" class="model-chip">Giới thiệu công ty</a>
+                <a href="#company" class="model-chip">Năng lực sản xuất</a>
+                <a href="#company" class="model-chip">Tiêu chuẩn chất lượng</a>
+                <a href="#company" class="model-chip">Catalog sản phẩm</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="#sec-domestic" class="nav-link">Dân dụng</a>
+          <div class="mega-dropdown">
+            <div class="mega-dropdown-inner">
+              <div class="mega-title-bar">
+                <h4>Bơm dân dụng (Domestic Pump)</h4>
+                <span>Mọi gia đình đều nên có — Chúng tôi am hiểu nguồn nước sinh hoạt</span>
+              </div>
+              <div class="model-chips" data-category-chips="Bơm dân dụng"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="#sec-commercial" class="nav-link">Thương mại</a>
+          <div class="mega-dropdown">
+            <div class="mega-dropdown-inner">
+              <div class="mega-title-bar">
+                <h4>Bơm thương mại (Commercial Pump)</h4>
+                <span>Máy bơm lý tưởng cho tòa nhà — Mọi nơi cần tăng áp</span>
+              </div>
+              <div class="model-chips" data-category-chips="Bơm thương mại"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="#sec-circulation" class="nav-link">Tuần hoàn</a>
+          <div class="mega-dropdown">
+            <div class="mega-dropdown-inner">
+              <div class="mega-title-bar">
+                <h4>Bơm tuần hoàn (Circulation Pump)</h4>
+                <span>Vận hành cực kỳ êm ái — 0.2kW &lt; 40dB, 0.6kW &lt; 50dB</span>
+              </div>
+              <div class="model-chips" data-category-chips="Bơm tuần hoàn"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="#sec-industrial" class="nav-link">Công nghiệp</a>
+          <div class="mega-dropdown">
+            <div class="mega-dropdown-inner">
+              <div class="mega-title-bar">
+                <h4>Bơm công nghiệp (Industrial Pump)</h4>
+                <span>Dải sản phẩm ấn tượng — Mọi nhu cầu của bạn đều có ở đây</span>
+              </div>
+              <div class="model-chips" data-category-chips="Bơm công nghiệp"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="#sec-firefight" class="nav-link">Cứu hỏa</a>
+          <div class="mega-dropdown">
+            <div class="mega-dropdown-inner">
+              <div class="mega-title-bar">
+                <h4>Bơm cứu hỏa & Cụm bơm (Fire Pump and Skid)</h4>
+                <span>Hướng tới bảo vệ con người và tài sản của bạn</span>
+              </div>
+              <div class="model-chips" data-category-chips="Bơm cứu hỏa và cụm bơm"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="#sec-submersible" class="nav-link">Bơm chìm</a>
+          <div class="mega-dropdown">
+            <div class="mega-dropdown-inner">
+              <div class="mega-title-bar">
+                <h4>Bơm chìm (Submersible Pump)</h4>
+                <span>Nước sạch, nước bẩn hay nước biển — Luôn có vật liệu phù hợp</span>
+              </div>
+              <div class="model-chips" data-category-chips="Bơm chìm"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="#sec-borehole" class="nav-link">Giếng khoan</a>
+          <div class="mega-dropdown">
+            <div class="mega-dropdown-inner">
+              <div class="mega-title-bar">
+                <h4>Bơm giếng sâu (Deep Well / Borehole Pump)</h4>
+                <span>Đa dạng dòng bơm giếng khoan — Nguồn nước ngầm là tài sản của bạn</span>
+              </div>
+              <div class="model-chips" data-category-chips="Bơm giếng sâu"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="#sec-pool" class="nav-link">Hồ bơi</a>
+          <div class="mega-dropdown">
+            <div class="mega-dropdown-inner">
+              <div class="mega-title-bar">
+                <h4>Bơm hồ bơi (Swimming Pool Pump)</h4>
+                <span>Thiết kế độc đáo & vận hành bền bỉ — Bơm hoàn hảo cho hồ bơi</span>
+              </div>
+              <div class="model-chips" data-category-chips="Bơm hồ bơi"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="nav-item">
+          <a href="#footer" class="nav-link">Đại lý</a>
+        </div>
+
+        <div class="nav-item">
+          <a href="#leave-message" class="nav-link">Chọn bơm</a>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="langBtn" title="Chọn ngôn ngữ" aria-label="Chọn ngôn ngữ">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+        </button>
+
+        <div class="lang-menu" id="langMenu">
+          <button type="button" class="active" data-lang="vi">Tiếng Việt (VI)</button>
+          <button type="button" data-lang="en">English (EN)</button>
+          <button type="button" data-lang="es">Español (ES)</button>
+          <button type="button" data-lang="fr">Français (FR)</button>
+          <button type="button" data-lang="ru">Русский (RU)</button>
+          <button type="button" data-lang="ar">العربية (AR)</button>
+        </div>
+
+        <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-label="Mở menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO BANNER ==================== -->
+  <section id="top" class="hero-banner-section">
+    <div class="hero-banner-box">
+      <svg class="hero-banner-svg" viewBox="0 0 1280 460" xmlns="http://www.w3.org/2000/svg">
+        <rect width="1280" height="460" fill="#f4f5f7"/>
+
+        <!-- Kệ trưng bày 2 tầng ở giữa -->
+        <rect x="442" y="135" width="465" height="22" fill="#8d939b"/>
+        <rect x="442" y="157" width="465" height="6" fill="#6d737b"/>
+        <rect x="442" y="238" width="465" height="22" fill="#8d939b"/>
+        <rect x="442" y="260" width="465" height="6" fill="#6d737b"/>
+
+        <!-- Hàng máy bơm tầng trên -->
+        <g transform="translate(458, 92)">
+          <rect x="0" y="12" width="48" height="22" rx="3" fill="#4f565e"/>
+          <rect x="14" y="6" width="22" height="8" rx="2" fill="#0072bc"/>
+          <rect x="48" y="14" width="26" height="18" rx="2" fill="#2f343a"/>
+          <circle cx="88" cy="23" r="14" fill="#676e77"/>
+        </g>
+        <g transform="translate(565, 96)">
+          <rect x="0" y="10" width="38" height="18" rx="2" fill="#cfd4da"/>
+          <rect x="38" y="8" width="28" height="22" rx="2" fill="#4f565e"/>
+          <circle cx="78" cy="19" r="12" fill="#2f343a"/>
+        </g>
+        <g transform="translate(670, 90)">
+          <rect x="0" y="14" width="44" height="18" rx="2" fill="#4f565e"/>
+          <rect x="12" y="8" width="20" height="7" rx="2" fill="#0095da"/>
+          <rect x="44" y="12" width="24" height="22" rx="2" fill="#2f343a"/>
+        </g>
+        <g transform="translate(765, 62)">
+          <rect x="28" y="2" width="24" height="22" rx="3" fill="#2f343a"/>
+          <rect x="31" y="24" width="18" height="26" fill="#676e77"/>
+          <rect x="16" y="50" width="48" height="22" rx="3" fill="#4f565e"/>
+        </g>
+        <g transform="translate(835, 92)">
+          <rect x="0" y="12" width="42" height="20" rx="2" fill="#4f565e"/>
+          <rect x="10" y="6" width="22" height="7" rx="2" fill="#0072bc"/>
+          <rect x="42" y="10" width="24" height="24" rx="2" fill="#2f343a"/>
+        </g>
+
+        <!-- Hàng máy bơm tầng dưới -->
+        <g transform="translate(465, 178)">
+          <rect x="0" y="14" width="42" height="20" rx="2" fill="#cfd4da"/>
+          <circle cx="54" cy="24" r="15" fill="#787f88"/>
+          <rect x="69" y="14" width="34" height="20" rx="2" fill="#2f343a"/>
+        </g>
+        <g transform="translate(580, 180)">
+          <circle cx="20" cy="22" r="16" fill="#8b929b"/>
+          <rect x="36" y="14" width="36" height="18" rx="2" fill="#4f565e"/>
+          <rect x="72" y="12" width="28" height="22" rx="2" fill="#2f343a"/>
+        </g>
+        <g transform="translate(695, 178)">
+          <rect x="0" y="14" width="40" height="20" rx="2" fill="#4f565e"/>
+          <rect x="10" y="8" width="20" height="7" rx="2" fill="#0095da"/>
+          <rect x="40" y="12" width="26" height="24" rx="2" fill="#2f343a"/>
+        </g>
+        <g transform="translate(780, 176)">
+          <rect x="10" y="0" width="20" height="18" rx="2" fill="#2f343a"/>
+          <rect x="6" y="18" width="28" height="22" rx="3" fill="#5a616a"/>
+        </g>
+        <g transform="translate(835, 172)">
+          <rect x="12" y="0" width="22" height="20" rx="2" fill="#2f343a"/>
+          <rect x="8" y="20" width="30" height="24" rx="3" fill="#4f565e"/>
+          <rect x="14" y="25" width="18" height="7" rx="1" fill="#0072bc"/>
+        </g>
+
+        <!-- Bơm tự mồi / dân dụng lớn bên trái -->
+        <g transform="translate(278, 86)">
+          <ellipse cx="44" cy="78" rx="40" ry="48" fill="#596069"/>
+          <ellipse cx="44" cy="78" rx="24" ry="30" fill="#737b84"/>
+          <circle cx="44" cy="78" r="11" fill="#e6eaee"/>
+          <rect x="28" y="12" width="32" height="24" rx="3" fill="#454b52"/>
+          <rect x="16" y="120" width="56" height="14" rx="2" fill="#3a3f45"/>
+        </g>
+
+        <!-- Bơm trục đứng bên trái -->
+        <g transform="translate(384, 58)">
+          <rect x="12" y="0" width="28" height="24" rx="3" fill="#2c3136"/>
+          <rect x="16" y="24" width="20" height="22" fill="#697079"/>
+          <rect x="10" y="46" width="32" height="10" rx="2" fill="#0072bc"/>
+          <rect x="14" y="56" width="24" height="148" fill="#9ea5ae"/>
+          <rect x="6" y="204" width="40" height="26" rx="3" fill="#495058"/>
+        </g>
+
+        <!-- Bơm công nghiệp cửa hút đôi dưới trái -->
+        <g transform="translate(242, 230)">
+          <rect x="14" y="148" width="136" height="18" rx="3" fill="#3b4046"/>
+          <circle cx="82" cy="96" r="56" fill="#4f565f"/>
+          <circle cx="82" cy="96" r="42" fill="#6a727c"/>
+          <circle cx="82" cy="96" r="24" fill="#d9dfe6"/>
+          <circle cx="82" cy="96" r="12" fill="#4f565f"/>
+          <rect x="0" y="76" width="28" height="40" rx="3" fill="#d4b44a"/>
+          <line x1="6" y1="80" x2="6" y2="112" stroke="#7a641b" stroke-width="2"/>
+          <line x1="12" y1="80" x2="12" y2="112" stroke="#7a641b" stroke-width="2"/>
+          <line x1="18" y1="80" x2="18" y2="112" stroke="#7a641b" stroke-width="2"/>
+          <circle cx="144" cy="112" r="26" fill="#cfd5dc" stroke="#6c737c" stroke-width="4"/>
+          <text x="144" y="116" text-anchor="middle" font-size="10" font-weight="800" fill="#0072bc">FANCY</text>
+        </g>
+
+        <!-- 2 bơm đa tầng đứng giữa dưới -->
+        <g transform="translate(454, 272)">
+          <rect x="12" y="0" width="28" height="22" rx="3" fill="#2c3136"/>
+          <rect x="10" y="42" width="32" height="10" rx="2" fill="#0072bc"/>
+          <rect x="14" y="52" width="24" height="72" fill="#8b929b"/>
+          <rect x="6" y="124" width="40" height="20" rx="2" fill="#474d55"/>
+        </g>
+        <g transform="translate(502, 278)">
+          <rect x="12" y="0" width="28" height="22" rx="3" fill="#2c3136"/>
+          <rect x="14" y="44" width="24" height="70" fill="#8b929b"/>
+          <rect x="6" y="114" width="40" height="20" rx="2" fill="#474d55"/>
+        </g>
+
+        <!-- Cụm bơm cứu hỏa / skid màu xanh nước biển đặc trưng -->
+        <g transform="translate(558, 224)">
+          <rect x="6" y="140" width="154" height="16" rx="2" fill="#005596"/>
+          <rect x="24" y="34" width="44" height="106" rx="3" fill="#0072bc"/>
+          <rect x="18" y="12" width="56" height="24" rx="3" fill="#2c3136"/>
+          <rect x="68" y="64" width="66" height="10" fill="#0095da"/>
+          <rect x="68" y="92" width="66" height="10" fill="#0072bc"/>
+          <circle cx="88" cy="69" r="9" fill="none" stroke="#cfd5dc" stroke-width="3"/>
+          <circle cx="114" cy="69" r="9" fill="none" stroke="#cfd5dc" stroke-width="3"/>
+          <rect x="122" y="48" width="26" height="68" rx="4" fill="#005596"/>
+          <rect x="116" y="28" width="38" height="22" rx="2" fill="#2c3136"/>
+        </g>
+
+        <!-- Bơm trục ngang công nghiệp -->
+        <g transform="translate(730, 258)">
+          <rect x="14" y="0" width="28" height="24" rx="3" fill="#2c3136"/>
+          <rect x="16" y="24" width="24" height="22" fill="#6b727b"/>
+          <circle cx="28" cy="62" r="22" fill="#4f565f"/>
+          <rect x="0" y="54" width="28" height="16" fill="#4f565f"/>
+          <rect x="6" y="84" width="54" height="12" rx="2" fill="#383d43"/>
+        </g>
+
+        <!-- Bơm chìm / giếng sâu bên phải -->
+        <g transform="translate(796, 226)">
+          <rect x="16" y="0" width="32" height="28" rx="4" fill="#3a3f45"/>
+          <rect x="12" y="28" width="40" height="76" rx="4" fill="#7c848e"/>
+          <rect x="22" y="48" width="20" height="8" rx="1" fill="#0072bc"/>
+          <rect x="6" y="104" width="52" height="26" rx="4" fill="#596069"/>
+        </g>
+        <g transform="translate(866, 240)">
+          <rect x="14" y="0" width="28" height="24" rx="3" fill="#3a3f45"/>
+          <rect x="10" y="24" width="36" height="72" rx="4" fill="#4b5159"/>
+          <rect x="4" y="96" width="48" height="22" rx="3" fill="#34393f"/>
+        </g>
+        <g transform="translate(924, 212)">
+          <rect x="26" y="0" width="30" height="26" rx="3" fill="#2c3136"/>
+          <rect x="22" y="26" width="38" height="106" rx="3" fill="#4b5159"/>
+          <rect x="0" y="72" width="26" height="22" rx="2" fill="#676e77"/>
+          <rect x="14" y="132" width="54" height="14" rx="2" fill="#2f343a"/>
+        </g>
+
+        <!-- Dàn bơm giếng khoan / bơm chìm mảnh cao bên phải cùng -->
+        <g transform="translate(996, 120)">
+          <rect x="0" y="0" width="12" height="165" fill="#9ea5ae"/>
+          <rect x="18" y="20" width="11" height="145" fill="#cfd5dc"/>
+          <rect x="34" y="10" width="12" height="155" fill="#8d949e"/>
+          <rect x="52" y="32" width="10" height="133" fill="#b6bdc6"/>
+          <rect x="68" y="16" width="12" height="149" fill="#7a818b"/>
+          <rect x="86" y="28" width="10" height="137" fill="#a8afb8"/>
+          <rect x="102" y="8" width="12" height="157" fill="#6c737c"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==================== OVERVIEW + 8 CATEGORY TILES ==================== -->
+  <section id="company" class="overview-section">
+    <div class="overview-grid">
+      <div class="overview-left">
+        <h1>Fancy Pump</h1>
+        <p>Nhà sản xuất và cung cấp máy bơm nước chất lượng cao chuyên biệt</p>
+        <a href="#sec-commercial" class="btn-all-products">Tất cả sản phẩm</a>
+      </div>
+
+      <div class="category-tiles-grid">
+        <a href="#sec-domestic" class="category-tile">
+          <svg viewBox="0 0 56 56">
+            <rect x="10" y="22" width="18" height="14" rx="2"/>
+            <rect x="14" y="16" width="10" height="6" rx="1"/>
+            <rect x="28" y="20" width="10" height="18" rx="1"/>
+            <circle cx="42" cy="29" r="5"/>
+            <line x1="8" y1="38" x2="48" y2="38"/>
+          </svg>
+          <span>Bơm dân dụng</span>
+        </a>
+
+        <a href="#sec-commercial" class="category-tile">
+          <svg viewBox="0 0 56 56">
+            <rect x="22" y="10" width="12" height="10" rx="1"/>
+            <rect x="24" y="20" width="8" height="18"/>
+            <rect x="19" y="38" width="18" height="6" rx="1"/>
+          </svg>
+          <span>Bơm thương mại</span>
+        </a>
+
+        <a href="#sec-circulation" class="category-tile">
+          <svg viewBox="0 0 56 56">
+            <circle cx="28" cy="28" r="9"/>
+            <line x1="28" y1="9" x2="28" y2="19"/>
+            <line x1="28" y1="37" x2="28" y2="47"/>
+            <line x1="22" y1="9" x2="34" y2="9"/>
+            <line x1="22" y1="47" x2="34" y2="47"/>
+          </svg>
+          <span>Bơm tuần hoàn</span>
+        </a>
+
+        <a href="#sec-industrial" class="category-tile">
+          <svg viewBox="0 0 56 56">
+            <circle cx="26" cy="26" r="10"/>
+            <circle cx="26" cy="26" r="4"/>
+            <path d="M26 16 L38 16 L38 24 L36 24"/>
+            <path d="M18 36 L14 44 L38 44 L34 36"/>
+          </svg>
+          <span>Bơm công nghiệp</span>
+        </a>
+
+        <a href="#sec-firefight" class="category-tile">
+          <svg viewBox="0 0 56 56">
+            <rect x="12" y="34" width="32" height="7" rx="1"/>
+            <rect x="16" y="18" width="10" height="16" rx="1"/>
+            <path d="M26 24 L36 24 L36 34"/>
+            <circle cx="38" cy="18" r="4"/>
+          </svg>
+          <span>Bơm cứu hỏa</span>
+        </a>
+
+        <a href="#sec-submersible" class="category-tile">
+          <svg viewBox="0 0 56 56">
+            <rect x="22" y="11" width="12" height="7" rx="1"/>
+            <rect x="19" y="18" width="18" height="15" rx="2"/>
+            <path d="M16 33 L40 33 L40 42 L24 42 L24 38 L16 38 Z"/>
+          </svg>
+          <span>Bơm chìm</span>
+        </a>
+
+        <a href="#sec-borehole" class="category-tile">
+          <svg viewBox="0 0 56 56">
+            <rect x="24" y="10" width="8" height="36" rx="1"/>
+            <line x1="24" y1="18" x2="32" y2="18"/>
+            <line x1="24" y1="36" x2="32" y2="36"/>
+          </svg>
+          <span>Bơm giếng khoan</span>
+        </a>
+
+        <a href="#sec-pool" class="category-tile">
+          <svg viewBox="0 0 56 56">
+            <rect x="12" y="20" width="22" height="16" rx="3"/>
+            <rect x="34" y="23" width="8" height="10" rx="1"/>
+            <path d="M16 20 L16 15 L22 15 L22 20"/>
+          </svg>
+          <span>Bơm hồ bơi</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8 PRODUCT SHOWCASE BLOCKS ==================== -->
+  <div class="showcase-list">
+
+    <!-- 1. Bơm thương mại -->
+    <section id="sec-commercial" class="showcase-item">
+      <h2 class="showcase-heading">Bơm thương mại</h2>
+      <p class="showcase-subtitle">Máy bơm lý tưởng cho tòa nhà của bạn</p>
+      <p class="showcase-desc">mọi nơi bạn cần tăng áp</p>
+      <div class="showcase-links">
+        <a href="javascript:void(0)" class="showcase-link" onclick="openDetailModal('Bơm thương mại')">Tìm hiểu thêm &gt;</a>
+        <a href="#leave-message" class="showcase-link" onclick="prefillInquiry('Bơm thương mại (CDM/CDMF, CDL/CDLF)')">Yêu cầu báo giá &gt;</a>
+      </div>
+      <div class="showcase-visual">
+        <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(135, 35)">
+            <rect x="65" y="0" width="76" height="44" rx="4" fill="#25292e"/>
+            <rect x="73" y="44" width="60" height="22" fill="#8b929c"/>
+            <rect x="52" y="66" width="102" height="16" rx="2" fill="#0072bc"/>
+            <rect x="64" y="82" width="78" height="96" fill="#b4bac2"/>
+            <rect x="56" y="88" width="94" height="6" fill="#7c838d"/>
+            <rect x="56" y="108" width="94" height="6" fill="#7c838d"/>
+            <rect x="56" y="128" width="94" height="6" fill="#7c838d"/>
+            <rect x="56" y="148" width="94" height="6" fill="#7c838d"/>
+            <rect x="44" y="178" width="118" height="22" rx="3" fill="#4b5159"/>
+            <rect x="78" y="66" width="50" height="14" rx="2" fill="#0095da"/>
+            <text x="103" y="76" text-anchor="middle" font-size="8.5" font-weight="800" fill="#ffffff">FANCY</text>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 2. Bơm công nghiệp -->
+    <section id="sec-industrial" class="showcase-item">
+      <h2 class="showcase-heading">Bơm công nghiệp</h2>
+      <p class="showcase-subtitle">Dải sản phẩm ấn tượng</p>
+      <p class="showcase-desc">Mọi nhu cầu của bạn đều có ở đây</p>
+      <div class="showcase-links">
+        <a href="javascript:void(0)" class="showcase-link" onclick="openDetailModal('Bơm công nghiệp')">Tìm hiểu thêm &gt;</a>
+        <a href="#leave-message" class="showcase-link" onclick="prefillInquiry('Bơm công nghiệp (FTD, FST, FW, FS)')">Yêu cầu báo giá &gt;</a>
+      </div>
+      <div class="showcase-visual">
+        <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(150, 22)">
+            <rect x="55" y="168" width="235" height="22" rx="3" fill="#3a3f45"/>
+            <circle cx="155" cy="106" r="64" fill="#4f565f"/>
+            <circle cx="155" cy="106" r="48" fill="#6b727b"/>
+            <circle cx="155" cy="106" r="28" fill="#d9dfe6"/>
+            <circle cx="155" cy="106" r="14" fill="#4f565f"/>
+            <rect x="12" y="84" width="44" height="44" rx="4" fill="#d7b64a"/>
+            <rect x="225" y="76" width="42" height="60" rx="3" fill="#cfd5dc" stroke="#6c737c" stroke-width="5"/>
+            <text x="246" y="110" text-anchor="middle" font-size="11" font-weight="800" fill="#0072bc">FANCY</text>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 3. Bơm tuần hoàn -->
+    <section id="sec-circulation" class="showcase-item">
+      <h2 class="showcase-heading">Bơm tuần hoàn</h2>
+      <p class="showcase-subtitle">Vận hành cực kỳ êm ái khi sử dụng</p>
+      <p class="showcase-desc">0.2kW&lt;40dB &nbsp; 0.6kW&lt;50dB</p>
+      <div class="showcase-links">
+        <a href="javascript:void(0)" class="showcase-link" onclick="openDetailModal('Bơm tuần hoàn')">Tìm hiểu thêm &gt;</a>
+        <a href="#leave-message" class="showcase-link" onclick="prefillInquiry('Bơm tuần hoàn (PUN, PH, MHI)')">Yêu cầu báo giá &gt;</a>
+      </div>
+      <div class="showcase-visual">
+        <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(215, 20)">
+            <ellipse cx="145" cy="122" rx="92" ry="74" fill="#5e656e"/>
+            <ellipse cx="132" cy="122" rx="68" ry="56" fill="#474d55"/>
+            <path d="M168 48 L242 48 C258 48 266 64 266 122 C266 180 258 196 242 196 L168 196 Z" fill="#0072bc"/>
+            <rect x="195" y="72" width="54" height="46" rx="4" fill="#1e242b"/>
+            <text x="222" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#38bdf8">888</text>
+            <text x="222" y="108" text-anchor="middle" font-size="9" font-weight="700" fill="#7dd3fc">kW</text>
+            <text x="218" y="156" text-anchor="middle" font-size="16" font-weight="900" fill="#ffffff">FANCY</text>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 4. Bơm dân dụng (Đồng bộ qb-peripheral-pump.html & JSON) -->
+    <section id="sec-domestic" class="showcase-item">
+      <h2 class="showcase-heading">Bơm dân dụng</h2>
+      <p class="showcase-subtitle">Mỗi ngôi nhà đều nên có một chiếc</p>
+      <p class="showcase-desc">Chúng tôi am hiểu nguồn nước hộ gia đình hơn</p>
+      <div class="showcase-links">
+        <a href="javascript:void(0)" class="showcase-link" onclick="openDetailModal('Bơm dân dụng')">Tìm hiểu thêm &gt;</a>
+        <a href="qb-peripheral-pump.html" class="showcase-link">Chi tiết bơm QB &gt;</a>
+        <a href="#leave-message" class="showcase-link" onclick="prefillInquiry('Bơm dân dụng (QB, FC, WZB)')">Yêu cầu báo giá &gt;</a>
+      </div>
+      <div class="showcase-visual">
+        <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(185, 22)">
+            <rect x="28" y="102" width="128" height="96" rx="6" fill="#5a616a"/>
+            <rect x="34" y="114" width="116" height="8" fill="#42474e"/>
+            <rect x="34" y="132" width="116" height="8" fill="#42474e"/>
+            <rect x="34" y="150" width="116" height="8" fill="#42474e"/>
+            <rect x="34" y="168" width="116" height="8" fill="#42474e"/>
+            <rect x="156" y="94" width="112" height="96" rx="4" fill="#6b727b"/>
+            <path d="M168 48 L266 48 L286 88 L286 106 L168 106 Z" fill="#0072bc"/>
+            <text x="226" y="72" text-anchor="middle" font-size="14" font-weight="900" fill="#ffffff" transform="skewX(16)">FANCY</text>
+            <rect x="268" y="116" width="28" height="32" rx="3" fill="#2c3136"/>
+          </g>
+        </svg>
+      </div>
+
+      <div id="domesticJsonBox" class="json-catalog-box">
+        <div class="json-catalog-head">
+          <div id="domesticJsonTitle" class="json-catalog-title">Danh sách dòng Bơm dân dụng (từ domestic-pump.json &amp; qb-peripheral-pump.json)</div>
+          <div id="domesticJsonMeta" class="json-catalog-meta">Đang tải dữ liệu...</div>
+        </div>
+        <div id="domesticJsonGrid" class="json-products-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Bơm chìm -->
+    <section id="sec-submersible" class="showcase-item">
+      <h2 class="showcase-heading">Bơm chìm</h2>
+      <p class="showcase-subtitle">Nước sạch, nước bẩn hay nước biển</p>
+      <p class="showcase-desc">Chúng tôi luôn có vật liệu phù hợp cho bạn</p>
+      <div class="showcase-links">
+        <a href="javascript:void(0)" class="showcase-link" onclick="openDetailModal('Bơm chìm')">Tìm hiểu thêm &gt;</a>
+        <a href="#leave-message" class="showcase-link" onclick="prefillInquiry('Bơm chìm (WQ, QDX, QD/QY)')">Yêu cầu báo giá &gt;</a>
+      </div>
+      <div class="showcase-visual">
+        <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(295, 16)">
+            <rect x="38" y="0" width="64" height="32" rx="5" fill="#3a3f45"/>
+            <rect x="26" y="32" width="88" height="106" rx="5" fill="#7d858f"/>
+            <rect x="52" y="64" width="36" height="12" rx="2" fill="#0072bc"/>
+            <text x="70" y="73" text-anchor="middle" font-size="8" font-weight="800" fill="#ffffff">FANCY</text>
+            <path d="M14 138 L126 138 L126 188 L56 188 L56 172 L14 172 Z" fill="#596069"/>
+            <rect x="64" y="188" width="54" height="18" rx="3" fill="#3e434a"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 6. Bơm giếng sâu -->
+    <section id="sec-borehole" class="showcase-item">
+      <h2 class="showcase-heading">Bơm giếng sâu</h2>
+      <p class="showcase-subtitle">Đa dạng dòng bơm giếng khoan</p>
+      <p class="showcase-desc">nguồn nước ngầm là tài sản của bạn</p>
+      <div class="showcase-links">
+        <a href="javascript:void(0)" class="showcase-link" onclick="openDetailModal('Bơm giếng sâu')">Tìm hiểu thêm &gt;</a>
+        <a href="#leave-message" class="showcase-link" onclick="prefillInquiry('Bơm giếng sâu (SD, SP, SSD)')">Yêu cầu báo giá &gt;</a>
+      </div>
+      <div class="showcase-visual">
+        <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(245, 16)">
+            <rect x="0" y="12" width="22" height="218" rx="2" fill="#aeb5be"/>
+            <rect x="40" y="28" width="18" height="202" rx="2" fill="#cfd5dc"/>
+            <rect x="78" y="4" width="24" height="226" rx="2" fill="#8b929b"/>
+            <rect x="122" y="34" width="18" height="196" rx="2" fill="#b9c0c9"/>
+            <rect x="160" y="16" width="22" height="214" rx="2" fill="#747b84"/>
+            <rect x="202" y="42" width="16" height="188" rx="2" fill="#c5cbd3"/>
+            <rect x="238" y="10" width="22" height="220" rx="2" fill="#5e656e"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 7. Bơm hồ bơi -->
+    <section id="sec-pool" class="showcase-item">
+      <h2 class="showcase-heading">Bơm hồ bơi</h2>
+      <p class="showcase-subtitle">Thiết kế độc đáo và vận hành bền bỉ</p>
+      <p class="showcase-desc">Máy bơm hoàn hảo cho hồ bơi của bạn</p>
+      <div class="showcase-links">
+        <a href="javascript:void(0)" class="showcase-link" onclick="openDetailModal('Bơm hồ bơi')">Tìm hiểu thêm &gt;</a>
+        <a href="#leave-message" class="showcase-link" onclick="prefillInquiry('Bơm hồ bơi (SPP, SMP, STP, SWIM)')">Yêu cầu báo giá &gt;</a>
+      </div>
+      <div class="showcase-visual">
+        <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(220, 32)">
+            <rect x="12" y="64" width="138" height="112" rx="10" fill="#4f565f"/>
+            <circle cx="66" cy="120" r="34" fill="#3a3f45" stroke="#788089" stroke-width="4"/>
+            <rect x="44" y="18" width="44" height="46" rx="4" fill="#6b727b"/>
+            <rect x="150" y="76" width="118" height="88" rx="6" fill="#5e656e"/>
+            <rect x="162" y="88" width="94" height="8" fill="#43484f"/>
+            <rect x="162" y="108" width="94" height="8" fill="#43484f"/>
+            <rect x="162" y="128" width="94" height="8" fill="#43484f"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- 8. Bơm cứu hỏa và cụm bơm -->
+    <section id="sec-firefight" class="showcase-item">
+      <h2 class="showcase-heading">Bơm cứu hỏa và cụm bơm</h2>
+      <p class="showcase-subtitle">Hướng tới bảo vệ con người</p>
+      <p class="showcase-desc">và tài sản của bạn</p>
+      <div class="showcase-links">
+        <a href="javascript:void(0)" class="showcase-link" onclick="openDetailModal('Bơm cứu hỏa và cụm bơm')">Tìm hiểu thêm &gt;</a>
+        <a href="#leave-message" class="showcase-link" onclick="prefillInquiry('Bơm cứu hỏa và cụm bơm (FEDJ, YE3, FS)')">Yêu cầu báo giá &gt;</a>
+      </div>
+      <div class="showcase-visual">
+        <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg">
+          <g transform="translate(195, 16)">
+            <rect x="14" y="198" width="335" height="22" rx="3" fill="#005596"/>
+            <rect x="48" y="42" width="76" height="156" rx="4" fill="#0072bc"/>
+            <rect x="34" y="8" width="104" height="36" rx="4" fill="#2c3136"/>
+            <rect x="124" y="86" width="142" height="14" fill="#0095da"/>
+            <rect x="124" y="132" width="142" height="14" fill="#0072bc"/>
+            <circle cx="158" cy="93" r="13" fill="none" stroke="#d0d6dd" stroke-width="4"/>
+            <circle cx="204" cy="93" r="13" fill="none" stroke="#d0d6dd" stroke-width="4"/>
+            <rect x="256" y="64" width="52" height="112" rx="6" fill="#005596"/>
+            <rect x="242" y="34" width="80" height="32" rx="3" fill="#2c3136"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ==================== LEAVE YOUR MESSAGE ==================== -->
+  <section id="leave-message" class="message-section">
+    <div class="message-container">
+      <h2 class="message-title">ĐỂ LẠI LỜI NHẮN CỦA BẠN</h2>
+      <form id="inquiryForm">
+        <div class="message-form-grid">
+          <input type="text" id="inpName" class="form-control" placeholder="Tên của bạn *" required />
+          <input type="email" id="inpEmail" class="form-control" placeholder="Email *" required />
+          <input type="text" id="inpPhone" class="form-control" placeholder="Di động/WhatsApp *" required />
+          <input type="text" id="inpCountry" class="form-control" placeholder="Quốc gia *" required />
+        </div>
+        <textarea
+          id="inpMessage"
+          class="form-textarea"
+          placeholder="Vui lòng để lại mã sản phẩm bạn quan tâm và chúng tôi sẽ liên hệ trong vòng 24 giờ *"
+          required
+        ></textarea>
+        <div class="form-submit-wrap">
+          <button type="submit" class="btn-submit-msg">Gửi</button>
+        </div>
+        <div id="formFeedback" class="form-feedback"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ==================== BLUE STRIPE DIVIDER ==================== -->
+  <div class="footer-stripe-divider"></div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer id="footer" class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand-name">FANCY</div>
+        <div class="footer-brand-slogan">the pump of arts</div>
+        <div class="footer-socials">
+          <a href="#footer" class="social-badge" aria-label="Facebook">f</a>
+          <a href="#footer" class="social-badge" aria-label="Twitter">𝕏</a>
+          <a href="#footer" class="social-badge" aria-label="LinkedIn">in</a>
+          <a href="#footer" class="social-badge" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">SẢN PHẨM</div>
+        <div class="footer-product-cols">
+          <ul class="footer-link-list">
+            <li><a href="#sec-domestic">Dân dụng</a></li>
+            <li><a href="#sec-commercial">Thương mại</a></li>
+            <li><a href="#sec-circulation">Tuần hoàn</a></li>
+            <li><a href="#sec-industrial">Công nghiệp</a></li>
+          </ul>
+          <ul class="footer-link-list">
+            <li><a href="#sec-firefight">Cứu hỏa</a></li>
+            <li><a href="#sec-submersible">Bơm chìm</a></li>
+            <li><a href="#sec-borehole">Giếng khoan</a></li>
+            <li><a href="#sec-pool">Hồ bơi</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title">Đại lý</div>
+        <ul class="footer-link-list">
+          <li><a href="#footer">Đại lý</a></li>
+          <li><a href="#leave-message">Liên hệ</a></li>
+          <li><a href="#company">Tin tức</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="footer-col-title">LIÊN HỆ</div>
+        <ul class="footer-contact-list">
+          <li>
+            <span class="footer-contact-bullet">▸</span>
+            <span>Add:Room 2-1002, Chuangye Building,Wanchang Road,Wenling City,Zhejiang, China</span>
+          </li>
+          <li>
+            <span class="footer-contact-bullet">▸</span>
+            <span>Tel:+86 13566667995</span>
+          </li>
+          <li>
+            <span class="footer-contact-bullet">▸</span>
+            <span>Fax:+86 576 86366377</span>
+          </li>
+          <li>
+            <span class="footer-contact-bullet">▸</span>
+            <span>E-mail:info@fancypump.com</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING RIGHT SIDEBAR ==================== -->
+  <aside class="floating-sidebar" aria-label="Thanh hỗ trợ nhanh">
+    <button type="button" class="float-inquiry-tab" onclick="scrollToInquiry()">BÁO GIÁ</button>
+    <button type="button" class="float-btn" title="Điện thoại: +86 13566667995" onclick="scrollToInquiry()">📞</button>
+    <button type="button" class="float-btn" title="Nhắn tin / WhatsApp" onclick="scrollToInquiry()">💬</button>
+    <button type="button" class="float-btn" title="Email: info@fancypump.com" onclick="scrollToInquiry()">✉</button>
+    <a href="#footer" class="float-btn" title="Facebook">f</a>
+  </aside>
+
+  <!-- ==================== PRODUCT DETAIL MODAL ==================== -->
+  <div id="detailModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="modalTitle">Chi tiết dòng bơm</h3>
+        <button type="button" class="modal-close" onclick="closeDetailModal()" aria-label="Đóng">&times;</button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <p id="modalDesc"></p>
+        <div id="modalExtra"></div>
+        <div class="modal-models-label">Danh sách mã dòng sản phẩm:</div>
+        <div id="modalChips" class="model-chips"></div>
+      </div>
+      <div class="modal-footer" id="modalFooter">
+        <a id="modalSourceLink" href="#" class="btn-modal-secondary" style="display:none;">Xem trang chi tiết</a>
+        <button type="button" class="btn-modal-secondary" onclick="closeDetailModal()">Đóng</button>
+        <button type="button" class="btn-modal-primary" id="modalInquiryBtn">Gửi yêu cầu báo giá</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const CATEGORY_DATA = {
+      "Bơm thương mại": {
+        sectionId: "#sec-commercial",
+        summary: "Máy bơm lý tưởng cho tòa nhà của bạn — phù hợp cho mọi hệ thống tăng áp, cấp nước tòa nhà, khách sạn, trung tâm thương mại và HVAC.",
+        models: ["CDM/CDMF", "CDL/CDLF", "FV", "CM", "MS", "CHL", "CHLF(T)", "FZ", "FWO", "FWC", "FDX", "2FDX"]
+      },
+      "Bơm công nghiệp": {
+        sectionId: "#sec-industrial",
+        summary: "Dải sản phẩm ấn tượng đáp ứng mọi nhu cầu bơm chuyển tải lưu lượng lớn, áp lực ổn định trong nhà máy, sản xuất và xử lý công nghiệp.",
+        models: ["FTD", "FST", "FW", "FS", "FCD", "F2CD", "FT", "FSP", "FSC"]
+      },
+      "Bơm tuần hoàn": {
+        sectionId: "#sec-circulation",
+        summary: "Vận hành cực kỳ êm ái khi sử dụng (0.2kW < 40dB, 0.6kW < 50dB), tối ưu cho hệ thống nước nóng, tuần hoàn nhiệt và điều hòa không khí.",
+        models: ["PUN", "PH", "MHI", "MHIL", "IPL", "FB", "FBA", "FBG", "FBT", "FBC", "FBZ", "FBE", "FBF", "FBD"]
+      },
+      "Bơm dân dụng": {
+        sectionId: "#sec-domestic",
+        summary: "Mỗi ngôi nhà đều nên có một chiếc — giải pháp cấp nước sạch, tăng áp và bơm đẩy đáng tin cậy cho hộ gia đình.",
+        models: ["QB", "FC", "FJW1", "FJW2", "FJW3", "FJA", "FJC", "FH", "F2C", "WZB", "FMB", "FAB", "FHS", "FPW", "FPA", "FPS", "FP"]
+      },
+      "Bơm chìm": {
+        sectionId: "#sec-submersible",
+        summary: "Nước sạch, nước bẩn hay nước biển — luôn có vật liệu và kết cấu phù hợp cho thoát nước thải, hố thu, thoát ngập và môi trường đặc thù.",
+        models: ["WQ", "WQB", "WQAS", "WQV", "WQS", "WQA", "WQQG", "KBZ/D/S", "QXN", "QDX/QDXS", "QD/QY", "V/VN/VD", "SPA", "HS", "SPL", "SPS", "QCK", "VX", "L"]
+      },
+      "Bơm giếng sâu": {
+        sectionId: "#sec-borehole",
+        summary: "Đa dạng dòng bơm giếng khoan — nguồn nước ngầm là tài sản của bạn, đáp ứng khai thác nước sâu, tưới tiêu và cấp nước tập trung.",
+        models: ["SD", "SP", "YS/YC", "SC", "QG", "SK", "SV", "SQG", "SSD", "SSP"]
+      },
+      "Bơm hồ bơi": {
+        sectionId: "#sec-pool",
+        summary: "Thiết kế độc đáo và vận hành bền bỉ — máy bơm hoàn hảo cho hồ bơi gia đình, khu nghỉ dưỡng và hệ thống lọc tuần hoàn nước hồ bơi.",
+        models: ["SPP", "SMP", "STP", "SUP", "SWIM", "SWP", "SFP", "SFE", "SEQ/WEQ", "SLP/WLP", "FZS", "WTB", "WPP", "WTC", "LP"]
+      },
+      "Bơm cứu hỏa và cụm bơm": {
+        sectionId: "#sec-firefight",
+        summary: "Hướng tới bảo vệ con người và tài sản của bạn — cụm bơm chữa cháy, bơm chính, bơm bù áp và thiết kế skid đồng bộ.",
+        models: ["FEDJ", "YE3", "FD", "FST", "FS", "FSM", "FSD", "CDL", "FV"]
+      }
+    };
+
+    const MODEL_PAGE_LINKS = {
+      "QB": "qb-peripheral-pump.html"
+    };
+
+    let domesticProductsCache = [];
+
+    function populateMegaMenuChips() {
+      document.querySelectorAll("[data-category-chips]").forEach((container) => {
+        const catName = container.getAttribute("data-category-chips");
+        const info = CATEGORY_DATA[catName];
+        if (!info) return;
+
+        container.innerHTML = info.models.map((code) => {
+          const href = MODEL_PAGE_LINKS[code] || info.sectionId;
+          return `<a href="${href}" class="model-chip">${code}</a>`;
+        }).join("");
+      });
+    }
+
+    function normalizeProductItem(raw, fallbackSubcat = "Dòng bơm dân dụng Fancy Pump") {
+      if (!raw || typeof raw !== "object") return null;
+      const code = raw.code || (raw.id ? String(raw.id).toUpperCase() : "MODEL");
+      const pageUrl = MODEL_PAGE_LINKS[code] || "";
+      return {
+        id: raw.id || code.toLowerCase(),
+        code,
+        name_vi: raw.name_vi || raw.short_name_en || raw.name_en || `Bơm dân dụng ${code}`,
+        name_en: raw.name_en || raw.short_name_en || code,
+        sub_category: raw.sub_category_vi || raw.sub_category || raw.sub_category_en || fallbackSubcat,
+        short_desc_vi: raw.short_desc_vi || raw.summary_vi || raw.summary_en || "Dùng cho cấp nước sinh hoạt, tăng áp hoặc hút/đẩy nước sạch hộ gia đình.",
+        features_vi: Array.isArray(raw.features_vi) ? raw.features_vi : [],
+        applications_vi: Array.isArray(raw.applications_vi) ? raw.applications_vi : [],
+        specs: raw.specs || {},
+        performance_table: Array.isArray(raw.performance_table) ? raw.performance_table : [],
+        page_url: pageUrl
+      };
+    }
+
+    async function fetchJsonSafe(path) {
+      try {
+        const res = await fetch(path, { cache: "no-store" });
+        if (!res.ok) return null;
+        return await res.json();
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function renderDomesticCards(products, catName, sourceLabel) {
+      domesticProductsCache = products;
+
+      const titleEl = document.getElementById("domesticJsonTitle");
+      const metaEl = document.getElementById("domesticJsonMeta");
+      const gridEl = document.getElementById("domesticJsonGrid");
+
+      titleEl.textContent = `Danh sách ${catName || "Bơm dân dụng"} (${products.length} dòng máy)`;
+      metaEl.textContent = `Nguồn: ${sourceLabel}`;
+
+      gridEl.innerHTML = products.map((p, idx) => {
+        const titleHtml = p.page_url
+          ? `<a href="${p.page_url}">${p.name_vi}</a>`
+          : p.name_vi;
+
+        const pageLinkHtml = p.page_url
+          ? `<a href="${p.page_url}" class="json-link-source">Trang chi tiết ↗</a>`
+          : "";
+
+        return `
+          <div class="json-product-card">
+            <div>
+              <div class="json-card-top">
+                <span class="json-code-badge">${p.code}</span>
+                <span class="json-subcat">${p.sub_category}</span>
+              </div>
+              <div class="json-card-title" style="margin-top:8px;">${titleHtml}</div>
+            </div>
+            <div class="json-card-desc">${p.short_desc_vi}</div>
+            <div class="json-card-actions">
+              <div class="json-action-group">
+                <button type="button" class="json-btn-detail" onclick="openDomesticProductModal(${idx})">Thông số &amp; Q-H</button>
+                ${pageLinkHtml}
+              </div>
+              <button type="button" class="json-btn-quote" onclick="prefillInquiry('${p.name_vi} (${p.code})')">Báo giá</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function initDomesticCatalog() {
+      const [qbJson, domesticJson] = await Promise.all([
+        fetchJsonSafe("./qb-peripheral-pump.json"),
+        fetchJsonSafe("./domestic-pump.json")
+      ]);
+
+      const overrideMap = new Map();
+      const qbProduct = qbJson && qbJson.product ? normalizeProductItem(qbJson.product) : null;
+      if (qbProduct) {
+        overrideMap.set(qbProduct.code.toUpperCase(), qbProduct);
+      }
+
+      if (domesticJson && Array.isArray(domesticJson.products) && domesticJson.products.length > 0) {
+        const merged = domesticJson.products.map((item) => {
+          const norm = normalizeProductItem(item);
+          return overrideMap.get(norm.code.toUpperCase()) || norm;
+        });
+        if (qbProduct && !merged.some((p) => p.code.toUpperCase() === qbProduct.code.toUpperCase())) {
+          merged.unshift(qbProduct);
+        }
+        const catName = (domesticJson.category && domesticJson.category.name_vi) || "Bơm dân dụng";
+        const srcText = qbProduct ? "domestic-pump.json + qb-peripheral-pump.json" : "domestic-pump.json";
+        renderDomesticCards(merged, catName, srcText);
+        return;
+      }
+
+      const fallbackProducts = CATEGORY_DATA["Bơm dân dụng"].models.map((code, i) => {
+        if (overrideMap.has(code.toUpperCase())) {
+          return overrideMap.get(code.toUpperCase());
+        }
+        return normalizeProductItem({
+          id: code.toLowerCase(),
+          code,
+          name_vi: `Bơm dân dụng ${code}`,
+          name_en: `${code} Domestic pump`,
+          sub_category: "Dòng bơm dân dụng Fancy Pump",
+          short_desc_vi: "Dùng cho cấp nước sinh hoạt, tăng áp hoặc hút/đẩy nước sạch hộ gia đình.",
+          features_vi: ["Vận hành ổn định cho nước sạch sinh hoạt", "Dễ lắp đặt và bảo trì"],
+          applications_vi: ["Cấp nước gia đình", "Tưới tiêu và cấp nước sinh hoạt"],
+          specs: {
+            power_hp: i === 2 || i === 3 || i === 5 ? "up to 1.5HP" : (i === 4 ? "up to 2HP" : "Đang cập nhật catalog"),
+            frequency_hz: [50, 60]
+          },
+          performance_table: []
+        });
+      });
+
+      const srcLabel = qbProduct
+        ? "qb-peripheral-pump.json + dữ liệu đồng bộ trang chủ"
+        : "dữ liệu đồng bộ trang chủ & qb-peripheral-pump.html";
+      renderDomesticCards(fallbackProducts, "Bơm dân dụng", srcLabel);
+    }
+
+    function setModalPageLink(url) {
+      const linkEl = document.getElementById("modalSourceLink");
+      if (url) {
+        linkEl.href = url;
+        linkEl.style.display = "inline-flex";
+      } else {
+        linkEl.removeAttribute("href");
+        linkEl.style.display = "none";
+      }
+    }
+
+    function openDomesticProductModal(index) {
+      const p = domesticProductsCache[index];
+      if (!p) return;
+
+      document.getElementById("modalTitle").textContent = `${p.name_vi} — Mã ${p.code}`;
+      document.getElementById("modalDesc").textContent = p.short_desc_vi || "";
+
+      const featuresHtml = Array.isArray(p.features_vi) && p.features_vi.length
+        ? `<div class="modal-models-label">Đặc điểm nổi bật:</div><ul class="modal-list">${p.features_vi.map(f => `<li>${f}</li>`).join("")}</ul>`
+        : "";
+
+      const appsHtml = Array.isArray(p.applications_vi) && p.applications_vi.length
+        ? `<div class="modal-models-label">Ứng dụng chính:</div><ul class="modal-list">${p.applications_vi.map(a => `<li>${a}</li>`).join("")}</ul>`
+        : "";
+
+      const specs = p.specs || {};
+      const freqList = Array.isArray(specs.frequency_hz) ? specs.frequency_hz : (Array.isArray(specs.frequencies_hz) ? specs.frequencies_hz : null);
+      const freqText = freqList ? `${freqList.join(" / ")} Hz` : (specs.frequency_hz || "50 / 60 Hz");
+      const liquidText = specs.liquid_type_vi || specs.liquid_type_en || "Nước sạch";
+      const windingText = specs.winding || "Theo catalog";
+
+      const perfRows = Array.isArray(p.performance_table) && p.performance_table.length
+        ? p.performance_table.map(row => `
+            <tr>
+              <td>${row.variant || "-"}</td>
+              <td>${row.flow_m3h ?? "-"}</td>
+              <td>${row.head_m ?? "-"}</td>
+              <td>${row.power_kw ?? "-"}</td>
+            </tr>
+          `).join("")
+        : `<tr><td colspan="4" style="color:#6c727a;">Đang cập nhật bảng lưu lượng (Q - m³/h) và cột áp (H - m) theo từng model chi tiết.</td></tr>`;
+
+      document.getElementById("modalExtra").innerHTML = `
+        ${featuresHtml}
+        ${appsHtml}
+        <div class="modal-models-label">Thông số kỹ thuật:</div>
+        <table class="modal-table">
+          <tr><th>Công suất (HP)</th><td>${specs.power_hp || "Theo catalog"}</td><th>Tần số</th><td>${freqText}</td></tr>
+          <tr><th>Chất lỏng</th><td>${liquidText}</td><th>Cuộn dây / Vật liệu</th><td>${windingText}</td></tr>
+        </table>
+        <div class="modal-models-label">Bảng lưu lượng (Q) &amp; cột áp (H):</div>
+        <table class="modal-table">
+          <thead>
+            <tr><th>Model</th><th>Lưu lượng Q (m³/h)</th><th>Cột áp H (m)</th><th>Công suất (kW)</th></tr>
+          </thead>
+          <tbody>${perfRows}</tbody>
+        </table>
+      `;
+
+      document.getElementById("modalChips").innerHTML = `<span class="model-chip">${p.code}</span>`;
+      setModalPageLink(p.page_url || "");
+      document.getElementById("modalInquiryBtn").onclick = () => {
+        closeDetailModal();
+        prefillInquiry(`${p.name_vi} (${p.code})`);
+      };
+
+      document.getElementById("detailModal").classList.add("open");
+    }
+
+    function openDetailModal(categoryName) {
+      const info = CATEGORY_DATA[categoryName];
+      if (!info) return;
+      document.getElementById("modalTitle").textContent = categoryName;
+      document.getElementById("modalDesc").textContent = info.summary;
+      document.getElementById("modalExtra").innerHTML = "";
+      setModalPageLink("");
+
+      const chipsWrap = document.getElementById("modalChips");
+      chipsWrap.innerHTML = "";
+      info.models.forEach((code) => {
+        if (MODEL_PAGE_LINKS[code]) {
+          const link = document.createElement("a");
+          link.href = MODEL_PAGE_LINKS[code];
+          link.className = "model-chip";
+          link.textContent = code;
+          chipsWrap.appendChild(link);
+        } else {
+          const chip = document.createElement("button");
+          chip.type = "button";
+          chip.className = "model-chip";
+          chip.textContent = code;
+          chip.onclick = () => {
+            closeDetailModal();
+            prefillInquiry(categoryName + " - Mã: " + code);
+          };
+          chipsWrap.appendChild(chip);
+        }
+      });
+
+      document.getElementById("modalInquiryBtn").onclick = () => {
+        closeDetailModal();
+        prefillInquiry(categoryName + " (" + info.models.join(", ") + ")");
+      };
+
+      document.getElementById("detailModal").classList.add("open");
+    }
+
+    function closeDetailModal() {
+      document.getElementById("detailModal").classList.remove("open");
+    }
+
+    function prefillInquiry(text) {
+      const textarea = document.getElementById("inpMessage");
+      if (textarea) {
+        textarea.value = "Quan tâm dòng sản phẩm: " + text + ". Vui lòng gửi catalog, thông số kỹ thuật và báo giá.";
+        textarea.focus();
+      }
+      document.getElementById("leave-message").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function scrollToInquiry() {
+      document.getElementById("leave-message").scrollIntoView({ behavior: "smooth" });
+      setTimeout(() => {
+        document.getElementById("inpName").focus();
+      }, 400);
+    }
+
+    document.getElementById("detailModal").addEventListener("click", function (e) {
+      if (e.target === this) closeDetailModal();
+    });
+
+    const langBtn = document.getElementById("langBtn");
+    const langMenu = document.getElementById("langMenu");
+    langBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      langMenu.classList.toggle("open");
+    });
+
+    langMenu.querySelectorAll("button").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        langMenu.querySelectorAll("button").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        langMenu.classList.remove("open");
+      });
+    });
+
+    document.addEventListener("click", () => {
+      langMenu.classList.remove("open");
+    });
+
+    document.getElementById("mobileMenuBtn").addEventListener("click", () => {
+      document.getElementById("mainNav").classList.toggle("mobile-open");
+    });
+
+    document.getElementById("inquiryForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("inpName").value.trim();
+      const feedback = document.getElementById("formFeedback");
+      feedback.style.display = "block";
+      feedback.textContent = "Cảm ơn " + name + "! Yêu cầu của bạn đã được ghi nhận, chúng tôi sẽ liên hệ trong vòng 24 giờ.";
+      this.reset();
+    });
+
+    populateMegaMenuChips();
+    initDomesticCatalog();
+  </script>
+</body>
+</html>
