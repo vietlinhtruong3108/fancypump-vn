@@ -1,217 +1,275 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Catalog Máy Bơm FANCY | 8 Danh Mục &amp; 105 Mã Sản Phẩm</title>
-  <meta name="description" content="Danh mục máy bơm công nghiệp, bơm dân dụng, bơm thương mại, bơm tuần hoàn, bơm cứu hỏa, bơm chìm, bơm giếng sâu và bơm hồ bơi FANCY." />
-  <link rel="stylesheet" href="assets/css/style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fancy Pump – Máy bơm nước chất lượng cao: gia dụng, công nghiệp, chữa cháy, bể bơi</title>
+<meta name="description" content="Fancy Pump (Chiết Giang) – nhà sản xuất và cung cấp máy bơm nước chất lượng cao: bơm gia dụng, thương mại, tuần hoàn, công nghiệp, chữa cháy, chìm, giếng khoan và bể bơi.">
+<meta name="keywords" content="máy bơm nước, bơm gia dụng, bơm công nghiệp, bơm chữa cháy, bơm chìm, bơm giếng khoan, bơm bể bơi, Fancy Pump">
+<link rel="canonical" href="https://fancy-pump.vn/">
+<meta property="og:title" content="Fancy Pump – Máy bơm nước chất lượng cao">
+<meta property="og:description" content="Dải sản phẩm bơm đầy đủ cho nhà ở, tòa nhà, nhà máy, chữa cháy và bể bơi.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fancy-pump.vn/">
+<meta property="og:image" content="https://fancypump.com/upload/banner/20250311/67cfff116d140.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E2B3F'/%3E%3Cpath d='M16 6c4 5.5 7 9 7 13a7 7 0 0 1-14 0c0-4 3-7.500 7-13z' fill='%2331B0D5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0E2B3F; --deep:#14405C; --water:#1B8AAE; --foam:#E7F2F6; --paper:#FAFCFD;
+  --ink:#16252F; --muted:#56686F; --line:#D3E1E7; --brass:#D99A1E;
+  --font:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:var(--font);color:var(--ink);background:var(--paper);line-height:1.65;font-size:16px}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:2px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.2;letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,3.4vw,2.2rem);font-weight:800;color:var(--navy)}
+.lead{color:var(--muted);max-width:60ch;margin-top:10px}
+section{padding:72px 0}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(14,43,63,.96);backdrop-filter:blur(6px)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:1.15rem}
+.logo svg{width:28px;height:28px}
+nav ul{display:flex;gap:26px;list-style:none}
+nav a{color:#CFE3EC;text-decoration:none;font-size:.93rem;font-weight:500}
+nav a:hover{color:#fff}
+.btn{display:inline-block;background:var(--brass);color:#1b1305;font-weight:600;padding:12px 24px;border-radius:6px;text-decoration:none;border:0;cursor:pointer;font:inherit;font-weight:600}
+.btn:hover{background:#ecab2c}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+#menu{display:none;background:none;border:0;color:#fff;font-size:1.6rem;cursor:pointer}
+
+/* hero */
+.hero{position:relative;background:var(--navy);color:#fff;padding:0;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url("https://fancypump.com/upload/banner/20250311/67cfff116d140.jpg") center/cover;opacity:.32}
+.hero .in{position:relative;padding:110px 0 130px;max-width:700px}
+.hero h1{font-size:clamp(2.2rem,6vw,3.8rem);font-weight:800}
+.hero p{margin:20px 0 32px;font-size:1.12rem;color:#CFE3EC;max-width:52ch}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.wave{position:absolute;left:0;bottom:-1px;width:100%;height:56px}
+
+/* categories */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:38px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/3;background:linear-gradient(135deg,var(--deep),var(--water));overflow:hidden}
+.card img{width:100%;height:100%;object-fit:cover}
+.card .tx{padding:16px 18px 20px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:1.05rem;color:var(--navy)}
+.card p{color:var(--muted);font-size:.9rem;margin:6px 0 14px;flex:1}
+.card a{font-weight:600;font-size:.9rem;color:var(--water);text-decoration:none}
+.card a:hover{text-decoration:underline}
+
+/* models */
+.models{background:var(--foam)}
+details{background:#fff;border:1px solid var(--line);border-radius:8px;margin-top:12px}
+summary{cursor:pointer;padding:16px 20px;font-weight:600;color:var(--navy);list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;color:var(--water);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details .chips{padding:0 20px 20px;display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--foam);border:1px solid var(--line);border-radius:5px;padding:4px 11px;font-size:.85rem;font-weight:500;color:var(--deep)}
+summary small{color:var(--muted);font-weight:400;margin-left:10px}
+
+/* about */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.facts{list-style:none;border-left:4px solid var(--water);padding-left:24px}
+.facts li{padding:12px 0;border-bottom:1px solid var(--line)}
+.facts li:last-child{border:0}
+.facts b{display:block;font-size:1.6rem;color:var(--navy);line-height:1.2}
+.facts span{color:var(--muted);font-size:.92rem}
+.about p+p{margin-top:14px}
+
+/* contact */
+.contact{background:var(--navy);color:#fff}
+.contact h2{color:#fff}
+.contact .lead{color:#B9D1DC}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:34px}
+.info dl{display:grid;grid-template-columns:120px 1fr;gap:14px 12px}
+.info dt{color:#8FB5C6}
+.info a{color:#fff}
+form{display:grid;gap:14px}
+label{font-size:.88rem;color:#B9D1DC;display:grid;gap:5px}
+input,textarea{font:inherit;padding:12px 14px;border-radius:6px;border:1px solid #2D5873;background:#0B2232;color:#fff;width:100%}
+input::placeholder,textarea::placeholder{color:#6F93A5}
+textarea{min-height:120px;resize:vertical}
+.note{font-size:.82rem;color:#8FB5C6}
+
+footer{background:#091B28;color:#8FB5C6;padding:28px 0;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+.float{position:fixed;right:16px;bottom:16px;z-index:15;display:flex;flex-direction:column;gap:10px}
+.float a{background:var(--brass);color:#1b1305;font-weight:600;text-decoration:none;padding:12px 18px;border-radius:30px;box-shadow:0 4px 14px rgba(0,0,0,.25);font-size:.92rem}
+
+@media(max-width:960px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .split,.cgrid{grid-template-columns:1fr;gap:34px}
+}
+@media(max-width:760px){
+  #menu{display:block}
+  nav{position:absolute;top:64px;left:0;right:0;background:var(--navy);display:none;padding:10px 20px 20px}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:14px}
+  .hero .in{padding:70px 0 100px}
+  section{padding:52px 0}
+}
+@media(max-width:480px){.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"CÔNG TY CỔ PHẦN MÁY BƠM VIỆT NAM","alternateName":"VINAPUMPJSC","url":"https://fancy-pump.vn/","telephone":"+84936250333","email":"sale@vinapumpjsc.com","taxID":"0107794475","address":{"@type":"PostalAddress","streetAddress":"CL26 - Tiểu khu đô thị Nam La Khê, Phường La Khê, Quận Hà Đông","addressLocality":"Hà Nội","addressCountry":"VN"}}</script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="brand">
-        <a class="brand-title" href="index.html">FANCY PUMP CATALOG</a>
-        <span class="brand-sub">Danh mục sản phẩm tĩnh • Đã chuẩn hoá dữ liệu</span>
-      </div>
-      <nav class="nav-links" aria-label="Danh mục bơm">
-        <a href="categories/domestic_pump.html">Bơm dân dụng</a>
-        <a href="categories/commercial_pump.html">Bơm thương mại</a>
-        <a href="categories/circulation_pump.html">Bơm tuần hoàn</a>
-        <a href="categories/industrial_pump.html">Bơm công nghiệp</a>
-        <a href="categories/fire_pump_skid.html">Bơm cứu hỏa & Cụm bơm</a>
-        <a href="categories/submersible_pump.html">Bơm chìm</a>
-        <a href="categories/deep_well_pump.html">Bơm giếng sâu</a>
-        <a href="categories/swimming_pool_pump.html">Bơm hồ bơi</a>
-      </nav>
-      <a class="hotline-badge" href="tel:0936250333">Hotline: 0936 250 333</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Fancy Pump – trang chủ">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3c5 6.500 9 10.500 9 15.500a9 9 0 0 1-18 0C7 13.500 11 9.500 16 3z" fill="#31B0D5"/><path d="M11 20a5 5 0 0 0 5 5" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+      Fancy Pump
+    </a>
+    <button id="menu" aria-label="Mở menu" aria-expanded="false">☰</button>
+    <nav id="nav" aria-label="Menu chính">
+      <ul>
+        <li><a href="#san-pham">Sản phẩm</a></li>
+        <li><a href="#dong-may">Dòng máy</a></li>
+        <li><a href="#gioi-thieu">Giới thiệu</a></li>
+        <li><a href="#lien-he">Liên hệ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="wrap in">
+    <h1>Máy bơm nước chất lượng cao cho mọi công trình</h1>
+    <p>Fancy Pump chuyên sản xuất và cung cấp máy bơm nước: từ bơm gia đình, tòa nhà, nhà máy đến hệ thống chữa cháy và bể bơi.</p>
+    <div class="cta">
+      <a class="btn" href="#san-pham">Xem sản phẩm</a>
+      <a class="btn ghost" href="#lien-he">Gửi yêu cầu báo giá</a>
     </div>
-  </header>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 56" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28c240 36 480 36 720 8s480-30 720 0v20H0z" fill="#FAFCFD"/></svg>
+</div>
 
-  <section class="hero">
-    <div class="container">
-      <h1>Danh Mục Máy Bơm FANCY (Đầy Đủ 8 Danh Mục)</h1>
-      <p>Tra cứu nhanh 105 mã bơm dân dụng, thương mại, tuần hoàn, công nghiệp, cứu hỏa &amp; cụm bơm, bơm chìm, bơm giếng sâu và bơm hồ bơi. Dữ liệu đã loại bỏ hoàn toàn các liên kết tên miền ngoài.</p>
-      <div class="search-box">
-        <input id="globalSearchInput" type="search" placeholder="Tìm theo mã bơm hoặc tên dòng (VD: QB, CDL, WQ, SPP, cứu hỏa...)" aria-label="Tìm kiếm mã bơm" />
-      </div>
+<section id="san-pham">
+  <div class="wrap">
+    <h2>8 nhóm máy bơm cho từng nhu cầu</h2>
+    <p class="lead">Chọn nhóm phù hợp với nơi bạn lắp đặt. Chưa chắc nên dùng loại nào? Gửi thông số lưu lượng và cột áp, chúng tôi sẽ tư vấn dòng máy.</p>
+    <div class="grid">
+      <article class="card"><div class="ph"><img loading="lazy" src="https://fancypump.com/upload/banner/20250308/67cbcf3cd4019.jpg" alt="Máy bơm gia dụng"></div><div class="tx"><h3>Bơm gia dụng</h3><p>Dành cho nhà ở: cấp nước, tăng áp tự động, bơm tự mồi.</p><a href="san-pham/bom-gia-dung/">Xem 17 dòng máy</a></div></article>
+      <article class="card"><div class="ph"><img loading="lazy" src="https://fancypump.com/upload/banner/20250308/67cbbdfa87b16.jpg" alt="Máy bơm thương mại tăng áp"></div><div class="tx"><h3>Bơm thương mại</h3><p>Tăng áp cho tòa nhà, khách sạn, trung tâm thương mại.</p><a href="san-pham/bom-thuong-mai/">Xem 12 dòng máy</a></div></article>
+      <article class="card"><div class="ph"><img loading="lazy" src="https://fancypump.com/upload/banner/20250308/67cbd0c29749b.jpg" alt="Máy bơm tuần hoàn"></div><div class="tx"><h3>Bơm tuần hoàn</h3><p>Vận hành rất êm: 0,2 kW dưới 40 dB, 0,6 kW dưới 50 dB.</p><a href="san-pham/bom-tuan-hoan/">Xem 14 dòng máy</a></div></article>
+      <article class="card"><div class="ph"><img loading="lazy" src="https://fancypump.com/upload/banner/20250308/67cbd0223a12c.jpg" alt="Máy bơm công nghiệp"></div><div class="tx"><h3>Bơm công nghiệp</h3><p>Dải sản phẩm rộng: ly tâm, hút đầu trục, hai cửa hút, trục đứng.</p><a href="san-pham/bom-cong-nghiep/">Xem 9 dòng máy</a></div></article>
+      <article class="card"><div class="ph"><img loading="lazy" src="https://fancypump.com/upload/banner/20250308/67cbd0473ba30.jpg" alt="Máy bơm chữa cháy"></div><div class="tx"><h3>Bơm chữa cháy và trạm bơm</h3><p>Bơm điện, bơm động cơ diesel và hệ thống trọn bộ bảo vệ con người, tài sản.</p><a href="san-pham/bom-chua-chay/">Xem 9 dòng máy</a></div></article>
+      <article class="card"><div class="ph"><img loading="lazy" src="https://fancypump.com/upload/banner/20250308/67cbd0368135a.jpg" alt="Máy bơm chìm"></div><div class="tx"><h3>Bơm chìm</h3><p>Cho nước sạch, nước thải hoặc nước biển, luôn có vật liệu phù hợp.</p><a href="san-pham/bom-chim/">Xem 19 dòng máy</a></div></article>
+      <article class="card"><div class="ph"><img loading="lazy" src="https://fancypump.com/upload/banner/20250308/67cbd03abc9a7.jpg" alt="Máy bơm giếng khoan"></div><div class="tx"><h3>Bơm giếng khoan</h3><p>Nhiều lựa chọn cho giếng sâu, kể cả bơm chạy bằng năng lượng mặt trời.</p><a href="san-pham/bom-gieng-khoan/">Xem 10 dòng máy</a></div></article>
+      <article class="card"><div class="ph"><img loading="lazy" src="https://fancypump.com/upload/banner/20250308/67cbd041b06f6.jpg" alt="Máy bơm bể bơi"></div><div class="tx"><h3>Bơm bể bơi</h3><p>Thiết kế riêng, vận hành tin cậy cho bể bơi, spa và bồn massage.</p><a href="san-pham/bom-be-boi/">Xem 15 dòng máy</a></div></article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <main class="container">
-    <div class="stats-grid">
-      <div class="stat-card">
-        <div class="stat-num">8</div>
-        <div class="stat-label">Danh mục bơm chính</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">105</div>
-        <div class="stat-label">Mã model đã chuẩn hoá</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">8 trang</div>
-        <div class="stat-label">Trang HTML danh mục riêng</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">0936 250 333</div>
-        <div class="stat-label">Tư vấn kỹ thuật &amp; báo giá</div>
-      </div>
+<section id="dong-may" class="models">
+  <div class="wrap">
+    <h2>Các dòng máy theo nhóm</h2>
+    <p class="lead">Mã dòng máy hiện có trong từng nhóm. Bấm vào nhóm để xem danh sách.</p>
+    <div id="series"></div>
+  </div>
+</section>
+
+<section id="gioi-thieu">
+  <div class="wrap split">
+    <div class="about">
+      <h2>Về VINAPUMPJSC</h2>
+      <p class="lead" style="max-width:none">Công ty cổ phần máy bơm Việt Nam (VINAPUMPJSC) cung cấp máy bơm nước Fancy Pump cho khách hàng tại Việt Nam, với trụ sở ở Hà Nội và chi nhánh tại TP. Hồ Chí Minh.</p>
+      <p>Bạn có thể chọn bơm cho căn hộ, tòa nhà, nhà xưởng, hệ thống chữa cháy hay bể bơi từ một đầu mối duy nhất, không phải làm việc với nhiều nhà cung cấp.</p>
+      <p>Gửi cho chúng tôi lưu lượng, cột áp và số lượng cần mua, chúng tôi sẽ tư vấn dòng máy phù hợp và báo giá.</p>
     </div>
+    <ul class="facts">
+      <li><b>8 nhóm sản phẩm</b><span>Gia dụng, thương mại, tuần hoàn, công nghiệp, chữa cháy, chìm, giếng khoan, bể bơi</span></li>
+      <li><b>Hơn 100 dòng máy</b><span>Từ bơm ngoại vi nhỏ đến bơm đa tầng cánh và bơm chữa cháy</span></li>
+      <li><b>2 văn phòng</b><span>Trụ sở tại Hà Nội và chi nhánh tại TP. Hồ Chí Minh</span></li>
+    </ul>
+  </div>
+</section>
 
-    <section id="searchResultsSection" style="display: none;">
-      <div class="section-head">
-        <h2>Kết quả tìm kiếm</h2>
-        <span id="searchResultsCount">0 kết quả</span>
+<section id="lien-he" class="contact">
+  <div class="wrap">
+    <h2>Liên hệ và báo giá</h2>
+    <p class="lead">Cho chúng tôi biết loại bơm, lưu lượng, cột áp và số lượng cần mua. Chúng tôi sẽ phản hồi qua email.</p>
+    <div class="cgrid">
+      <div class="info">
+        <dl>
+          <dt>Công ty</dt><dd>CÔNG TY CỔ PHẦN MÁY BƠM VIỆT NAM (VINAPUMPJSC)</dd>
+          <dt>Mã số thuế</dt><dd>0107794475</dd>
+          <dt>Trụ sở</dt><dd>CL26 - Tiểu khu đô thị Nam La Khê, Phường La Khê, Quận Hà Đông, Thành phố Hà Nội</dd>
+          <dt>Chi nhánh HCM</dt><dd>Số 9/2, Đường 22, Phường Hiệp Bình Chánh, TP. Thủ Đức, TP. Hồ Chí Minh</dd>
+          <dt>Điện thoại</dt><dd><a href="tel:0936250333">0936 250 333</a></dd>
+          <dt>Zalo</dt><dd><a href="https://zalo.me/0936250333" target="_blank" rel="noopener">0936 250 333</a></dd>
+          <dt>Email</dt><dd><a href="mailto:sale@vinapumpjsc.com">sale@vinapumpjsc.com</a></dd>
+        </dl>
       </div>
-      <div id="searchResultsGrid" class="models-grid"></div>
-    </section>
-
-    <section>
-      <div class="section-head">
-        <h2>Tất cả 8 danh mục sản phẩm</h2>
-        <span>Chọn danh mục để xem đầy đủ mã bơm</span>
-      </div>
-      <div class="category-grid">
-      <article class="cat-card">
-        <div>
-          <h3><a href="categories/domestic_pump.html">Bơm dân dụng</a></h3>
-          <div class="cat-en">Domestic Pump</div>
-          <p class="cat-summary">Dòng máy bơm nước sạch dân dụng, bơm cấp nước sinh hoạt, tưới vườn, bơm tăng áp bình tích áp nhỏ và bơm ngoại vi cánh xoáy.</p>
-          <div class="model-chips">
-            <span class="chip">QB</span><span class="chip">FC</span><span class="chip">FJW1</span><span class="chip">FJW2</span><span class="chip">FJW3</span><span class="chip">FJA</span><span class="chip">FJC</span><span class="chip">FH</span>
-            <span class="chip">+9 mã</span>
-          </div>
-        </div>
-        <div class="cat-footer">
-          <strong>17 mã bơm</strong>
-          <a href="categories/domestic_pump.html">Xem chi tiết →</a>
-        </div>
-      </article>
-      <article class="cat-card">
-        <div>
-          <h3><a href="categories/commercial_pump.html">Bơm thương mại</a></h3>
-          <div class="cat-en">Commercial Pump</div>
-          <p class="cat-summary">Dòng bơm ly tâm trục đứng, trục ngang và bơm đa tầng cánh phục vụ cấp nước tòa nhà, hệ thống tăng áp và công trình thương mại.</p>
-          <div class="model-chips">
-            <span class="chip">CDM/CDMF</span><span class="chip">CDL/CDLF</span><span class="chip">FV</span><span class="chip">CM</span><span class="chip">MS</span><span class="chip">CHL</span><span class="chip">CHLF(T)</span><span class="chip">FZ</span>
-            <span class="chip">+4 mã</span>
-          </div>
-        </div>
-        <div class="cat-footer">
-          <strong>12 mã bơm</strong>
-          <a href="categories/commercial_pump.html">Xem chi tiết →</a>
-        </div>
-      </article>
-      <article class="cat-card">
-        <div>
-          <h3><a href="categories/circulation_pump.html">Bơm tuần hoàn</a></h3>
-          <div class="cat-en">Circulation Pump</div>
-          <p class="cat-summary">Dòng bơm tuần hoàn nước nóng, nước lạnh, hệ thống sưởi, điều hòa HVAC và giải nhiệt tuần hoàn liên tục.</p>
-          <div class="model-chips">
-            <span class="chip">PUN</span><span class="chip">PH</span><span class="chip">MHI</span><span class="chip">MHIL</span><span class="chip">IPL</span><span class="chip">FB</span><span class="chip">FBA</span><span class="chip">FBG</span>
-            <span class="chip">+6 mã</span>
-          </div>
-        </div>
-        <div class="cat-footer">
-          <strong>14 mã bơm</strong>
-          <a href="categories/circulation_pump.html">Xem chi tiết →</a>
-        </div>
-      </article>
-      <article class="cat-card">
-        <div>
-          <h3><a href="categories/industrial_pump.html">Bơm công nghiệp</a></h3>
-          <div class="cat-en">Industrial Pump</div>
-          <p class="cat-summary">Dòng bơm lưu lượng lớn, cột áp cao, bơm trục rời/trục liền phục vụ nhà máy, sản xuất công nghiệp, cấp thoát nước quy mô lớn.</p>
-          <div class="model-chips">
-            <span class="chip">FTD</span><span class="chip">FST</span><span class="chip">FW</span><span class="chip">FS</span><span class="chip">FCD</span><span class="chip">F2CD</span><span class="chip">FT</span><span class="chip">FSP</span>
-            <span class="chip">+1 mã</span>
-          </div>
-        </div>
-        <div class="cat-footer">
-          <strong>9 mã bơm</strong>
-          <a href="categories/industrial_pump.html">Xem chi tiết →</a>
-        </div>
-      </article>
-      <article class="cat-card">
-        <div>
-          <h3><a href="categories/fire_pump_skid.html">Bơm cứu hỏa & Cụm bơm</a></h3>
-          <div class="cat-en">Fire Pump and Skid</div>
-          <p class="cat-summary">Dòng bơm chữa cháy, bơm bù áp, cụm bơm PCCC tiêu chuẩn phục vụ nhà xưởng, tòa nhà cao tầng và khu công nghiệp.</p>
-          <div class="model-chips">
-            <span class="chip">FEDJ</span><span class="chip">YE3</span><span class="chip">FD</span><span class="chip">FST</span><span class="chip">FS</span><span class="chip">FSM</span><span class="chip">FSD</span><span class="chip">CDL</span>
-            <span class="chip">+1 mã</span>
-          </div>
-        </div>
-        <div class="cat-footer">
-          <strong>9 mã bơm</strong>
-          <a href="categories/fire_pump_skid.html">Xem chi tiết →</a>
-        </div>
-      </article>
-      <article class="cat-card">
-        <div>
-          <h3><a href="categories/submersible_pump.html">Bơm chìm</a></h3>
-          <div class="cat-en">Submersible Pump</div>
-          <p class="cat-summary">Dòng máy bơm đặt chìm chuyên thoát nước thải, nước mưa, hố móng công trình, bơm bùn loãng và thoát ngập.</p>
-          <div class="model-chips">
-            <span class="chip">WQ</span><span class="chip">WQB</span><span class="chip">WQAS</span><span class="chip">WQV</span><span class="chip">WQS</span><span class="chip">WQA</span><span class="chip">WQQG</span><span class="chip">KBZ/D/S</span>
-            <span class="chip">+11 mã</span>
-          </div>
-        </div>
-        <div class="cat-footer">
-          <strong>19 mã bơm</strong>
-          <a href="categories/submersible_pump.html">Xem chi tiết →</a>
-        </div>
-      </article>
-      <article class="cat-card">
-        <div>
-          <h3><a href="categories/deep_well_pump.html">Bơm giếng sâu</a></h3>
-          <div class="cat-en">Deep Well / Borehole Pump</div>
-          <p class="cat-summary">Dòng bơm hỏa tiễn / bơm giếng khoan sâu cột áp cao phục vụ khai thác nước ngầm, cấp nước đô thị và tưới tiêu quy mô lớn.</p>
-          <div class="model-chips">
-            <span class="chip">SD</span><span class="chip">SP</span><span class="chip">YS/YC</span><span class="chip">SC</span><span class="chip">QG</span><span class="chip">SK</span><span class="chip">SV</span><span class="chip">SQG</span>
-            <span class="chip">+2 mã</span>
-          </div>
-        </div>
-        <div class="cat-footer">
-          <strong>10 mã bơm</strong>
-          <a href="categories/deep_well_pump.html">Xem chi tiết →</a>
-        </div>
-      </article>
-      <article class="cat-card">
-        <div>
-          <h3><a href="categories/swimming_pool_pump.html">Bơm hồ bơi</a></h3>
-          <div class="cat-en">Swimming Pool Pump</div>
-          <p class="cat-summary">Dòng bơm lọc tuần hoàn, bơm bể bơi gia đình, resort, spa và hồ cảnh quan có khả năng chống ăn mòn hóa chất bể bơi.</p>
-          <div class="model-chips">
-            <span class="chip">SPP</span><span class="chip">SMP</span><span class="chip">STP</span><span class="chip">SUP</span><span class="chip">SWIM</span><span class="chip">SWP</span><span class="chip">SFP</span><span class="chip">SFE</span>
-            <span class="chip">+7 mã</span>
-          </div>
-        </div>
-        <div class="cat-footer">
-          <strong>15 mã bơm</strong>
-          <a href="categories/swimming_pool_pump.html">Xem chi tiết →</a>
-        </div>
-      </article>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-row">
-      <div><strong>FANCY PUMP CATALOG</strong> — Bộ trang HTML/JS tĩnh chạy trực tiếp trên host.</div>
-      <div>Liên hệ tư vấn: <a href="tel:0936250333">0936 250 333</a></div>
+      <form id="f">
+        <label>Họ và tên<input name="name" required autocomplete="name"></label>
+        <label>Email hoặc số điện thoại<input name="contact" required autocomplete="email"></label>
+        <label>Nội dung yêu cầu<textarea name="msg" id="msg" required placeholder="Ví dụ: Cần bơm tăng áp cho tòa nhà 10 tầng, lưu lượng 20 m³/h, 5 máy."></textarea></label>
+        <button class="btn" type="submit">Gửi yêu cầu</button>
+        <p class="note">Nút gửi sẽ mở ứng dụng email trên máy bạn với nội dung đã điền sẵn.</p>
+      </form>
     </div>
-  </footer>
+  </div>
+</section>
+</main>
 
-  <script src="assets/js/catalog.js"></script>
-  <script>
-    window.initGlobalSearch(
-      "data/product-library.json",
-      "globalSearchInput",
-      "searchResultsSection",
-      "searchResultsGrid",
-      "searchResultsCount"
-    );
-  </script>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Công ty cổ phần máy bơm Việt Nam (VINAPUMPJSC). MST 0107794475.</span>
+    <span>fancy-pump.vn</span>
+  </div>
+</footer>
+
+<div class="float"><a href="https://zalo.me/0936250333" target="_blank" rel="noopener">Chat Zalo</a></div>
+
+<script>
+var S=[
+["Bơm gia dụng","QB FC FJW1 FJW2 FJW3 FJA FJC FH F2C WZB FMB FAB FHS FPW FPA FPS FP"],
+["Bơm thương mại","CDM/CDMF CDL/CDLF FV CM MS CHL CHLF(T) FZ FWO FWC FDX 2FDX"],
+["Bơm tuần hoàn","PUN PH MHI MHIL IPL FB FBA FBG FBT FBC FBZ FBE FBF FBD"],
+["Bơm công nghiệp","FTD FST FW FS FCD F2CD FT FSP FSC"],
+["Bơm chữa cháy","FEDJ YE3 FD FST FS FSM FSD CDL FV"],
+["Bơm chìm","WQ WQB WQAS WQV WQS WQA WQQG KBZ/D/S QXN QDX/QDXS QD/QY V/VN/VD SPA HS SPL SPS QCK VX L"],
+["Bơm giếng khoan","SD SP YS/YC SC QG SK SV SQG SSD SSP"],
+["Bơm bể bơi","SPP SMP STP SUP SWIM SWP SFP SFE SEQ/WEQ SLP/WLP FZS WTB WPP WTC LP"]
+];
+var box=document.getElementById("series");
+S.forEach(function(g,i){
+  var d=document.createElement("details"); if(i===0)d.open=true;
+  var codes=g[1].split(" ");
+  var s=document.createElement("summary");
+  s.innerHTML=g[0]+"<span><small>"+codes.length+" dòng</small></span>";
+  var c=document.createElement("div"); c.className="chips";
+  codes.forEach(function(x){var e=document.createElement("span");e.className="chip";e.textContent=x;c.appendChild(e)});
+  d.appendChild(s);d.appendChild(c);box.appendChild(d);
+});
+var m=document.getElementById("menu"),n=document.getElementById("nav");
+m.onclick=function(){var o=n.classList.toggle("open");m.setAttribute("aria-expanded",o)};
+n.onclick=function(e){if(e.target.tagName==="A"){n.classList.remove("open");m.setAttribute("aria-expanded","false")}};
+document.querySelectorAll("[data-q]").forEach(function(a){
+  a.onclick=function(){var t=document.getElementById("msg");if(!t.value)t.value="Tôi cần báo giá "+a.dataset.q.toLowerCase()+". ";}
+});
+document.getElementById("f").onsubmit=function(e){
+  e.preventDefault();var f=e.target;
+  var body="Họ tên: "+f.name.value+"\nLiên hệ: "+f.contact.value+"\n\n"+f.msg.value;
+  location.href="mailto:sale@vinapumpjsc.com?subject="+encodeURIComponent("Yêu cầu báo giá từ fancy-pump.vn")+"&body="+encodeURIComponent(body);
+};
+</script>
 </body>
 </html>
